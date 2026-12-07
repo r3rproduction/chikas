@@ -1,106 +1,1030 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-CA">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chikas — Tout sur Chikas | R3R Production</title>
-<meta name="description" content="Chikas : artiste IA de R3R Production / The Fame Corporation. Portail officiel.">
-<link rel="stylesheet" href="assets/css/fame.css">
-<script src="assets/js/fame.js" defer></script>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: ; frame-src https:; media-src 'self' https://fame-server.thastevefame.workers.dev; connect-src 'self' https://fame-server.thastevefame.workers.dev https://fame-server-backup.thastevefame.workers.dev https://cloudflareinsights.com; font-src 'self'; object-src 'none'; base-uri 'self'">
+<!-- STAGING SEULEMENT — portail Chikas, copie adaptée du portail Steve Fame (5-6 déc. 2026), redesign 6 déc. 2026 : palette noir / blanc / rose foncé. Non publié, ne pas pousser sans l'approbation de Steve. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chikas — FUSION PURE | R3R Production</title>
+<meta name="description" content="Chikas, artiste R3R Production : son EP FUSION PURE (5 titres, sorti le 4 décembre 2026), MP3 remasterisés à télécharger, lecteur 45 tours, Spotify et YouTube.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://r3rproduction.github.io/chikas">
+<meta property="og:title" content="Chikas — FUSION PURE">
+<meta property="og:description" content="Artiste R3R Production. EP FUSION PURE (5 titres, 4 déc. 2026) — MP3 remasterisés, lecteur 45 tours, Spotify et YouTube.">
+<meta property="og:image" content="https://r3rproduction.github.io/chikas/assets/fusion-pure-cover.jpg">
+<meta property="og:image:width" content="2048">
+<meta property="og:image:height" content="2048">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chikas — FUSION PURE">
+<meta name="twitter:description" content="Artiste R3R Production. EP FUSION PURE (5 titres, 4 déc. 2026).">
+<meta name="twitter:image" content="https://r3rproduction.github.io/chikas/assets/fusion-pure-cover.jpg">
+<style>
+.skip-link{position:absolute;top:0;left:0;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;z-index:100}
+.skip-link:focus{width:auto;height:auto;margin:0;padding:10px 16px;overflow:visible;clip:auto;clip-path:none;background:#880E4F;color:#fff;font-weight:bold}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#000;color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6;overflow-x:hidden;padding-top:67px}
+img{max-width:100%;height:auto}
+a{color:#F06292;text-decoration:none}
+a:hover{color:#F8BBD0;text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
+.lang{text-align:center;padding:24px 0 0}
+.lang button{background:transparent;color:#fff;border:1px solid #C2185B;border-radius:999px;padding:8px 18px;margin:0 6px;cursor:pointer;font-weight:bold}
+.lang button.active{background:#880E4F;border-color:#880E4F;color:#fff}
+header{text-align:center;padding:40px 0 16px}
+.photo{display:block;width:100%;max-width:320px;height:auto;border-radius:8px;border:3px solid #C2185B;box-shadow:0 0 30px rgba(194,24,91,.55);margin:0 auto}
+/* Touche simpliste (Steve, 5 déc. 2026) : halos adoucis, titres de section sans halo, sections plus aérées — style futuriste sombre, palette noir / blanc / rose foncé (décision de Steve, 6 déc. 2026). */
+h1{font-size:clamp(2rem,6vw,3.4rem);letter-spacing:.12em;margin:28px 0 10px;text-shadow:0 0 12px rgba(194,24,91,.35)}
+::selection{background:#880E4F;color:#fff}
+h1 .accent{color:#F06292}
+.tagline{font-size:1.2rem;color:#F06292;margin:0 0 24px}
+.backlink{display:inline-block;margin-bottom:8px;font-weight:bold}
+nav{text-align:center;padding:16px 0 32px}
+nav a{color:#fff;margin:0 16px;font-weight:bold;white-space:nowrap}
+nav a:hover{color:#F06292}
+.hero{background:linear-gradient(135deg,#3D0A26,#1A000E 60%,#220011);border:1px solid #C2185B;border-radius:16px;padding:40px 32px;text-align:center;margin-bottom:48px;box-shadow:0 0 20px rgba(194,24,91,.18)}
+.hero .kicker{color:#F06292;letter-spacing:.25em;font-weight:bold;font-size:.85rem;text-transform:uppercase}
+.hero h2{margin:14px 0;font-size:clamp(1.5rem,4vw,2.2rem)}
+.hero p{margin:12px 0}
+section{margin-bottom:64px}
+h2.sec{color:#F06292;font-size:1.8rem;border-bottom:2px solid #880E4F;padding-bottom:12px;margin-bottom:24px}
+.card{background:#111;border:1px solid #333;border-top:3px solid #880E4F;border-radius:14px;padding:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.badge{display:inline-block;background:#880E4F;color:#fff;font-weight:bold;border-radius:999px;padding:6px 14px;font-size:.85rem;margin-bottom:14px}
+.accent{color:#F06292;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #333;vertical-align:top}
+th{color:#F06292}
+ol.tracks{margin:12px 0;padding-left:24px}
+ol.tracks li{margin-bottom:10px}
+ol.tracks .track-links{font-size:.85em;white-space:nowrap}
+ol.tracks .track-soon{color:#888;font-size:.85em}
+ol.tracks .feat{color:#F06292}
+.cover{width:100%;max-width:420px;border-radius:10px;display:block;margin:0 auto 18px}
+.artist img.cover{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;display:block;margin-bottom:18px}
+.artist h3{margin:0 0 8px;font-size:1.4rem}
+.artist .role{color:#F06292;margin:0 0 16px;font-weight:bold}
+.artist ul{margin:0 0 18px;padding-left:20px}
+.artist li{margin-bottom:8px}
+.artist .links a{display:inline-block;margin-right:18px;font-weight:bold}
+.video-wrap{max-width:860px;margin:0 auto 24px}
+.video-wrap iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px}
+.video-wrap video{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}
+.official-videos .video-wrap{max-width:none;margin:0}
+.official-videos .sound-btn{display:block;width:100%;text-align:center;background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;padding:10px 14px;cursor:pointer;font-family:inherit;font-size:1rem;font-weight:bold;margin-top:10px}
+.official-videos .sound-btn:hover{background:#880E4F}
+.official-videos .sound-btn[data-on="1"]{background:#880E4F}
+.official-videos .vid-title{margin:10px 0 0;font-size:.95rem;text-align:center}
+.links-list{list-style:none;padding:0;margin:0}
+.links-list li{margin-bottom:16px}
+.share{text-align:center;margin-bottom:56px}
+.share .kicker{color:#F06292;letter-spacing:.25em;font-weight:bold;font-size:.85rem;text-transform:uppercase}
+.share-buttons{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:24px}
+.share-btn{display:inline-block;padding:12px 20px;border:1px solid #C2185B;border-radius:24px;color:#fff;text-decoration:none;font-size:14px;font-weight:700;background:#111;font-family:inherit;cursor:pointer}
+.share-btn:hover{background:#D81B60;color:#fff;text-decoration:none}
+.share-btn.copy{background:#880E4F;border-color:#880E4F;color:#fff}
+.share-btn.copy:hover{background:#D81B60;color:#fff}
+footer{text-align:center;border-top:1px solid #333;padding:48px 20px 56px;color:#ccc}
+footer img{width:90px;height:90px;border-radius:50%;object-fit:cover;border:2px solid #C2185B;margin-bottom:18px}
+footer p{margin:10px 0}
+
+
+/* Pochettes des albums */
+.album-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.album-card{background:#111;border:1px solid #333;border-top:3px solid #880E4F;border-radius:14px;padding:16px}
+.album-card img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;display:block;margin-bottom:12px;border:1px solid #333}
+.cover-wrap{position:relative;display:block;container-type:inline-size}
+.album-card .cover-wrap{margin-bottom:12px}
+.album-card .cover-wrap>img{margin-bottom:0}
+.pa-badge{position:absolute;left:4.6%;bottom:4.6%;background:#000;color:#fff;border:2px solid #fff;text-align:center;font-family:'Arial Narrow',Arial,sans-serif;font-weight:700;line-height:1.18;padding:.45em .55em;z-index:2;box-sizing:border-box}
+.pa-badge .pa-top{display:block;font-size:11px;font-size:3.3cqw;letter-spacing:.02em}
+.pa-badge .pa-bot{display:block;font-size:13px;font-size:4.2cqw;letter-spacing:.02em}
+
+.album-card h3{margin:0 0 6px;font-size:1.15rem}
+.album-card p{margin:6px 0;font-size:.95rem}
+.album-card .tracks{font-size:.92rem}
+/* Discographie — refonte 5 déc. 2026 (Steve 13:40/13:41) : pochettes en gros, album ouvrable au clic sur la pochette, titre cliquable = lecture, un seul bouton Download par chanson, aucune ligne de lecture par chanson. */
+.album-card .cover-wrap,.album-card>img{cursor:pointer}
+.album-card .tracks{display:none;list-style:none;padding-left:0;counter-reset:piste}
+.album-card.open .tracks{display:block}
+.album-card.open{border-color:#C2185B}
+.album-card h3.cover-toggle{cursor:pointer}
+.album-card .tracks li{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.album-card .tracks li::before{counter-increment:piste;content:counter(piste) ".";color:#F8BBD0;font-weight:bold;flex:0 0 auto}
+.track-title{flex:1;min-width:180px;text-align:left;background:transparent;border:1px solid transparent;border-radius:10px;color:#fff;padding:10px 12px;cursor:pointer;font-family:inherit;font-size:1rem;font-weight:bold}
+.track-title:hover{background:#880E4F;border-color:#C2185B}
+.track-title:focus-visible{outline:2px solid #C2185B;outline-offset:2px}
+.album-card .mini-dl{background:#880E4F;border:1px solid #C2185B;border-radius:10px;color:#fff;padding:12px 16px;cursor:pointer;font-family:inherit;font-size:1rem;font-weight:bold;white-space:nowrap}
+.album-card .mini-dl:hover{background:#D81B60}
+.mini-dl-off{background:#222;border:1px solid #444;border-radius:10px;color:#888;padding:12px 16px;cursor:not-allowed;font-family:inherit;font-size:1rem;font-weight:bold;white-space:nowrap}
+.album-card .single-msg{flex-basis:100%}
+.album-mini{display:flex;gap:16px;align-items:flex-start;margin-bottom:22px}
+.album-mini img{width:120px;flex:0 0 120px;border-radius:10px;border:1px solid #333}
+.album-mini h3{margin:0 0 6px;font-size:1.15rem}
+.album-mini p{margin:6px 0;font-size:.95rem}
+.album-mini .tracks{font-size:.92rem}
+/* Lecteurs : clic pour ecouter, un seul a la fois */
+.song-player{margin-bottom:14px}
+.song-player .load-player{display:block;width:100%;text-align:left;background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;padding:12px 14px;cursor:pointer;font-family:inherit;font-size:1rem;font-weight:bold}
+.song-player .load-player:hover{background:#880E4F}
+.song-player .load-player .meta{display:block;font-weight:normal;color:#F8BBD0;font-size:.9rem;margin-top:2px}
+.song-player .slot iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;margin-top:10px}
+.song-player .slot.spotify iframe{aspect-ratio:auto;height:352px}
+
+
+/* Banniere epinglee en haut de toutes les sections */
+#top-banner{position:fixed;top:0;left:0;right:0;z-index:1500;height:64px;background:#000;border-bottom:3px solid #880E4F;display:flex;align-items:center;justify-content:center}
+#top-banner img{height:58px;width:auto;max-width:96vw;object-fit:contain;display:block}
+
+/* Menu latéral (icône en haut à gauche) : une seule section visible à la fois */
+#menu-btn{position:fixed;top:81px;left:14px;z-index:2000;width:48px;height:48px;border:2px solid #C2185B;border-radius:10px;background:#880E4F;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 0 16px rgba(194,24,91,.5)}
+#menu-btn svg{width:24px;height:24px}
+#menu-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:2001;display:none}
+#menu-overlay.open{display:block}
+#side-panel{position:fixed;top:0;left:0;bottom:0;width:min(320px,85vw);background:#1A000E;border-right:2px solid #C2185B;z-index:2002;transform:translateX(-105%);transition:transform .25s ease;padding:143px 20px 20px;overflow-y:auto}
+#side-panel.open{transform:translateX(0)}
+#side-panel h2{color:#F06292;font-size:1.1rem;letter-spacing:.15em;text-transform:uppercase;margin:0 0 16px}
+#side-panel button{display:block;width:100%;text-align:left;background:transparent;border:1px solid #880E4F;border-radius:10px;color:#fff;padding:12px 14px;margin-bottom:10px;font-size:1rem;font-weight:bold;cursor:pointer;font-family:inherit}
+#side-panel button:hover{border-color:#C2185B}
+#side-panel button.active{background:#880E4F;border-color:#C2185B;color:#fff}
+#side-panel a.eco-link{display:block;text-align:left;background:transparent;border:1px solid #880E4F;border-radius:10px;color:#fff;padding:12px 14px;margin-bottom:10px;font-size:1rem;font-weight:bold;cursor:pointer;text-decoration:none}
+#side-panel a.eco-link:hover{border-color:#C2185B}
+.page-section{display:none}
+.page-section.active{display:block}
+.signature{max-width:340px;width:100%;height:auto;border-radius:10px;display:block;margin:24px auto 4px}
+.lyrics{font-size:.92rem;line-height:1.55;white-space:pre-line;background:#111;border:1px solid #333;border-left:3px solid #880E4F;border-radius:10px;padding:14px 16px}
+/* Textes : paroles originales + traduction (FR sur le portail français, EN sur le portail anglais) */
+#textes-filtre{width:100%;max-width:420px;background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;padding:10px 12px;font-size:1rem;font-family:inherit;margin:0 0 6px}
+#textes-compte{color:#ccc;font-size:.9rem;margin:6px 0 18px}
+.texte-chanson{background:#111;border:1px solid #333;border-left:3px solid #880E4F;border-radius:10px;padding:16px 18px;margin:0 0 18px}
+.texte-chanson h3{margin:0 0 4px;font-size:1.2rem}
+.texte-chanson .texte-meta{color:#ccc;font-size:.88rem;margin:0 0 12px}
+.texte-chanson .texte-label{font-weight:bold;color:#F06292;margin:14px 0 6px}
+.texte-chanson .lyrics{margin:0 0 6px}
+html[lang="en"] .lyr-fr{display:none}
+html[lang="fr-CA"] .lyr-en{display:none}
+@media (max-width:600px){.wrap{padding:0 16px 48px}nav a{margin:0 10px}}
+.qq-controls{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.qq-controls input,.qq-controls select{flex:1;min-width:200px;background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;padding:10px 12px;font-size:1rem;font-family:inherit}
+.album-dl-wrap{padding:0 14px 14px}
+.album-dl{display:block;width:100%;background:#880E4F;border:1px solid #C2185B;border-radius:10px;color:#fff;padding:12px 14px;cursor:pointer;font-family:inherit;font-size:1rem;font-weight:bold}
+.album-dl:hover{background:#D81B60}
+.album-dl:disabled{background:#222;border-color:#444;color:#888;cursor:not-allowed}
+.card>.album-dl{margin-bottom:22px}
+.dl-msg{color:#F8BBD0;font-weight:bold;margin:10px 0 0}
+#dl-list .dl-row{display:flex;gap:12px;align-items:flex-start;background:#111;border:1px solid #333;border-left:3px solid #880E4F;border-radius:10px;padding:10px 12px;margin:0 0 10px}
+#dl-list .dl-cover{width:56px;height:56px;flex:0 0 56px;object-fit:cover;border-radius:6px;border:1px solid #333}
+#dl-list .dl-info{flex:1;min-width:0}
+#dl-list .dl-title{font-weight:bold}
+#dl-list .dl-meta{color:#ccc;font-size:.88rem;margin-top:2px}
+#dl-list audio{width:100%;max-width:440px;margin-top:8px;display:block}
+#dl-list .dl-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+#dl-list .mini-dl{background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;padding:8px 12px;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:bold;white-space:nowrap}
+#dl-list .mini-dl:hover{background:#880E4F}
+#dl-list .song-sel{width:18px;height:18px;accent-color:#880E4F;cursor:pointer}
+#dl-list .single-msg{color:#F8BBD0;font-weight:bold;font-size:.9rem}
+#dl-list .dl-listen{font-size:.9rem}
+#dl-count{color:#F06292;font-weight:bold}
+#dl-promo-msg{color:#ccc}
+#dl-albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:0 0 14px}
+#dl-albums .album-dl{width:auto;margin:0;font-size:.92rem;padding:10px 12px}
+#dl-albums .dl-msg{grid-column:1/-1}
+#dl-albums .dl-album-cell{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap}
+#dl-albums .dl-album-cover{width:48px;height:48px;flex:0 0 48px;object-fit:cover;border-radius:6px;border:1px solid #333}
+#dl-albums .dl-album-cell .album-dl{flex:1}
+#dl-albums .dl-album-cell .dl-msg{flex:1 1 100%}
+@media (max-width:600px){#dl-list .dl-row{flex-wrap:wrap}#dl-list .dl-cover{width:48px;height:48px;flex-basis:48px}}
+</style>
+
+<style>
+/* Chikas — styles propres (complètent le CSS repris du portail Steve Fame).
+   Palette : noir / blanc / rose foncé (décision de Steve, 6 déc. 2026).
+   Photo de profil : illustration officielle de Chikas (assets/chikas-photo.jpg). Photo Spotify vérifiée 6 déc. 2026 — voir la section Photos. */
+.hero{background:linear-gradient(rgba(26,0,14,.62),rgba(26,0,14,.80)),url('assets/header.jpg') center 38%/cover no-repeat,linear-gradient(135deg,#3D0A26,#1A000E 60%,#220011);border-color:#C2185B}
+#top-banner img{width:min(1100px,96vw);height:58px;object-fit:cover;object-position:center 42%}
+.song-row{background:#111;border:1px solid #333;border-left:3px solid #880E4F;border-radius:10px;padding:14px 16px;margin:0 0 12px}
+.song-row .song-title{font-weight:bold;font-size:1.05rem}
+.song-row .song-meta{color:#ccc;font-size:.9rem}
+.song-row .song-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.song-row button{background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;padding:12px 20px;min-height:48px;cursor:pointer;font-family:inherit;font-size:1rem;font-weight:bold}
+.song-row button:hover{background:#880E4F}
+.song-row audio{width:100%;max-width:440px;margin-top:10px;display:block}
+.promo-box{background:#111;border:1px solid #fff;border-radius:12px;padding:16px 18px;margin:0 0 20px}
+.promo-box p{margin:8px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.promo-box label{font-weight:bold;margin-right:8px}
+.promo-box input{background:#000;color:#fff;border:1px solid #fff;border-radius:999px;padding:12px 16px;font-family:inherit;font-size:1rem;min-width:200px;min-height:48px;flex:1}
+.promo-box button{background:#880E4F;color:#fff;border:1px solid #C2185B;border-radius:999px;padding:12px 20px;min-height:48px;font-size:1rem;font-weight:bold;cursor:pointer;font-family:inherit}
+.promo-box button:hover{background:#D81B60;color:#fff}
+#promo-msg{font-weight:bold}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;background:#880E4F;border:1px solid #C2185B;border-radius:10px;color:#fff;font-size:1rem;font-weight:bold;cursor:pointer;font-family:inherit;text-align:center}
+.btn:hover{background:#D81B60;color:#fff;text-decoration:none}
+.dl-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;background:#880E4F;border:1px solid #C2185B;border-radius:10px;color:#fff;font-size:1rem;font-weight:bold;cursor:pointer;font-family:inherit}
+.dl-btn:hover{background:#D81B60;color:#fff}
+.album-card .tracks .dl-btn{white-space:nowrap}
+.track-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;margin:4px 6px 4px 0;border:1px solid #C2185B;border-radius:10px;background:#111;color:#fff;font-size:1rem;font-weight:bold}
+.track-link:hover{background:#880E4F;color:#fff;text-decoration:none}
+.track-dur{color:#ccc;font-size:.9rem;white-space:nowrap}
+.portal-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:0}
+.portal-links strong{font-size:1rem}
+.portal-links a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:1px solid #C2185B;border-radius:999px;background:#111;color:#fff;font-size:1rem;font-weight:bold}
+.portal-links a:hover{background:#880E4F;color:#fff;text-decoration:none}
+.note-bientot{background:#111;border:1px dashed #C2185B;border-radius:10px;padding:14px 16px;color:#F8BBD0;font-weight:bold}
+.pricing{list-style:none;padding:0;margin:16px 0}
+.pricing li{padding:8px 0;border-bottom:1px solid #333}
+.payment-note{color:#F8BBD0;font-weight:bold}
+figure{margin:0 0 18px}
+figure figcaption{font-size:.9rem;color:#ccc;margin-top:8px}
+.video-wrap iframe,.spotify-embed{display:block;width:100%;border:0;border-radius:10px}
+.spotify-embed{height:352px}
+@media (max-width:600px){
+.song-row button{flex:1 1 100%;justify-content:center}
+.btn,.dl-btn{display:flex;width:100%;justify-content:center}
+.track-link{display:flex;width:100%;justify-content:center;margin:6px 0}
+.portal-links a{flex:1 1 45%;justify-content:center}
+}
+</style>
+<style>
+/* ---- Lecteur 45 tours : tout est scopé sous #lecteur ------------------ */
+#lecteur .lecteur-carte{padding:28px}
+#lecteur .lecteur-compte-ligne{text-align:center;margin:0 0 8px}
+#lecteur-compte{color:#F06292;font-weight:bold}
+#lecteur .lecteur-intro{text-align:center;color:#ccc;margin:0 0 28px}
+
+/* ---- Haut du lecteur : platine + panneau ------------------------------ */
+#lecteur .lecteur-haut{display:flex;flex-direction:column;align-items:center;gap:28px}
+@media (min-width:760px){
+  #lecteur .lecteur-haut{flex-direction:row;align-items:flex-start;justify-content:center;gap:40px}
+  #lecteur .lecteur-panneau{flex:1;min-width:0;max-width:460px;padding-top:24px}
+}
+#lecteur .lecteur-panneau{width:100%;max-width:460px}
+
+/* ---- Platine + vinyle -------------------------------------------------- */
+#lecteur .lecteur-platine{position:relative;flex:0 0 auto;line-height:0}
+#lecteur .vinyle{
+  --vinyle-taille:320px;
+  width:var(--vinyle-taille);height:var(--vinyle-taille);
+  margin:0 auto;border-radius:50%;position:relative;
+  background:
+    repeating-radial-gradient(circle at 50% 50%, #050505 0 2px, #1c1c1c 2px 3px, #050505 3px 5px);
+  border:1px solid #333;
+  box-shadow:0 0 44px rgba(194,24,91,.28), 0 10px 30px rgba(0,0,0,.8), inset 0 0 0 6px #000;
+}
+/* Reflet léger sur le vinyle (ne tourne pas avec le disque : il est fixe) */
+#lecteur .lecteur-platine::after{
+  content:"";position:absolute;inset:0;margin:0 auto;
+  width:var(--vinyle-taille);height:var(--vinyle-taille);border-radius:50%;
+  background:conic-gradient(from 210deg, transparent 0deg, rgba(255,255,255,.10) 40deg, transparent 90deg, transparent 180deg, rgba(255,255,255,.05) 230deg, transparent 280deg);
+  pointer-events:none;
+}
+/* Rotation : UNIQUEMENT quand .playing est présent (ajouté par le JS). */
+@keyframes lecteur-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+#lecteur .vinyle.playing{animation:lecteur-spin 3s linear infinite}
+/* Un vrai 45 tours fait 1 tour en 1,33 s ; 3 s/tour est choisi ici pour
+   garder l'étiquette lisible. Vitesse visuelle seulement. */
+@media (prefers-reduced-motion:reduce){
+  #lecteur .vinyle.playing{animation:none}
+}
+@media (min-width:760px){
+  #lecteur .vinyle{--vinyle-taille:440px}
+  #lecteur .lecteur-platine::after{width:var(--vinyle-taille);height:var(--vinyle-taille)}
+}
+@media (min-width:1080px){
+  #lecteur .vinyle{--vinyle-taille:480px}
+  #lecteur .lecteur-platine::after{width:var(--vinyle-taille);height:var(--vinyle-taille)}
+}
+/* Étiquette centrale rose foncé */
+#lecteur .vinyle-etiquette{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:34%;height:34%;border-radius:50%;
+  background:radial-gradient(circle at 50% 35%, #C2185B, #880E4F 70%, #880E4F);
+  border:2px solid rgba(255,255,255,.25);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;color:#fff;line-height:1.25;padding:4px;
+}
+#lecteur .vinyle-etiquette .vinyle-nom{font-weight:bold;letter-spacing:.12em;font-size:clamp(.7rem,2.6vw,1rem);text-transform:uppercase}
+#lecteur .vinyle-etiquette .vinyle-format{font-size:clamp(.6rem,2vw,.8rem);letter-spacing:.3em;text-transform:uppercase}
+#lecteur .vinyle-etiquette .vinyle-label{font-size:clamp(.5rem,1.8vw,.68rem);letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+/* Trou central + axe (spindle) : par-dessus l'étiquette */
+#lecteur .vinyle-axe{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:14px;height:14px;border-radius:50%;
+  background:#fff;border:2px solid #111;
+  box-shadow:0 0 0 2px rgba(255,255,255,.35);
+}
+/* Bras de lecture décoratif (CSS seul, ne touche pas au contrat JS) */
+#lecteur .vinyle-bras{position:absolute;top:-14px;right:-6px;width:120px;height:120px;pointer-events:none}
+#lecteur .vinyle-bras-pivot{
+  position:absolute;top:0;right:0;width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, #444, #111 70%);
+  border:2px solid #C2185B;
+}
+#lecteur .vinyle-bras::before{
+  content:"";position:absolute;top:14px;right:14px;width:8px;height:96px;
+  background:linear-gradient(#ddd,#888);border-radius:4px;
+  transform:rotate(-32deg);transform-origin:top center;
+}
+#lecteur .vinyle.playing ~ .vinyle-bras::before{transform:rotate(-18deg)}
+@media (max-width:759px){#lecteur .vinyle-bras{display:none}}
+
+/* ---- Titre en cours ----------------------------------------------------- */
+#lecteur .lecteur-en-cours{display:flex;gap:14px;align-items:center;margin-bottom:20px}
+#lecteur-pochette{
+  width:76px;height:76px;flex:0 0 76px;object-fit:cover;
+  border-radius:10px;border:1px solid #333;display:block;background:#111;
+}
+#lecteur-titre{font-weight:bold;font-size:1.15rem;line-height:1.3}
+#lecteur-album{color:#ccc;font-size:.95rem;margin-top:2px}
+
+/* ---- Contrôles ---------------------------------------------------------- */
+#lecteur .lecteur-controles{display:flex;gap:16px;align-items:center;justify-content:center;margin-bottom:8px}
+#lecteur .lecteur-controles button{
+  background:#111;border:1px solid #880E4F;border-radius:50%;color:#fff;
+  cursor:pointer;font-family:inherit;font-weight:bold;
+  width:56px;height:56px;font-size:1.25rem;line-height:1;
+  display:flex;align-items:center;justify-content:center;
+}
+#lecteur .lecteur-controles button:hover{background:#880E4F}
+#lecteur .lecteur-controles button:focus-visible{outline:2px solid #C2185B;outline-offset:3px}
+#lecteur-play{
+  width:76px !important;height:76px !important;font-size:1.8rem !important;
+  background:#880E4F !important;border-color:#C2185B !important;
+  box-shadow:0 0 26px rgba(194,24,91,.5);
+}
+#lecteur-play:hover{background:#D81B60 !important}
+#lecteur-etat{text-align:center;color:#ccc;font-size:.9rem;margin:0 0 16px}
+#lecteur-mode{text-align:center;color:#ccc;font-size:.9rem;margin:-8px 0 16px}
+
+/* ---- Progression + temps ------------------------------------------------ */
+#lecteur-progress{
+  height:12px;background:#222;border:1px solid #333;border-radius:999px;
+  cursor:pointer;overflow:hidden;margin-bottom:8px;
+}
+#lecteur-progress-barre{height:100%;width:0%;background:#D81B60;border-radius:999px}
+#lecteur .lecteur-temps-ligne{text-align:right;color:#ccc;font-size:.9rem;margin-bottom:16px}
+#lecteur-temps{font-variant-numeric:tabular-nums}
+
+/* ---- Volume -------------------------------------------------------------- */
+#lecteur .lecteur-volume-ligne{display:flex;gap:12px;align-items:center;justify-content:center}
+#lecteur .lecteur-volume-ligne label{font-weight:bold;white-space:nowrap}
+#lecteur-volume{width:180px;max-width:60%;accent-color:#880E4F;cursor:pointer}
+#lecteur-audio{display:none}
+
+/* ---- Liste des titres ---------------------------------------------------- */
+#lecteur .lecteur-liste-titre{
+  color:#F06292;font-size:1.4rem;border-bottom:2px solid #880E4F;
+  padding-bottom:12px;margin:36px 0 20px;
+}
+#lecteur .lecteur-liste-vide{color:#ccc;text-align:center}
+#lecteur .lecteur-groupe{display:flex;gap:12px;align-items:center;margin:22px 0 10px}
+#lecteur .lecteur-groupe-pochette{
+  width:56px;height:56px;flex:0 0 56px;object-fit:cover;
+  border-radius:6px;border:1px solid #333;display:block;background:#111;
+}
+#lecteur .lecteur-groupe-titre{margin:0;font-size:1.15rem}
+#lecteur .lecteur-piste{
+  display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+  background:#111;border:1px solid #333;border-left:3px solid #880E4F;
+  border-radius:10px;padding:10px 12px;margin:0 0 10px;
+}
+#lecteur .lecteur-piste .lecteur-piste-titre{font-weight:bold;flex:1;min-width:0}
+#lecteur .lecteur-piste .lecteur-piste-meta{color:#ccc;font-size:.88rem}
+#lecteur .lecteur-piste.jouable{cursor:pointer}
+#lecteur .lecteur-piste.jouable:hover{background:#1A000D;border-color:#C2185B}
+#lecteur .lecteur-piste.jouable.en-cours{background:#1A000D;border-color:#C2185B}
+#lecteur .lecteur-piste.jouable.en-cours .lecteur-piste-titre{color:#F06292}
+#lecteur .lecteur-piste.jouable .lecteur-piste-icone{color:#F06292;font-weight:bold}
+#lecteur .lecteur-piste.non-jouable{opacity:.85}
+#lecteur .lecteur-piste .track-links{font-size:.85em;white-space:nowrap}
+#lecteur .lecteur-piste .track-soon{color:#888;font-size:.85em}
+
+/* ---- GROS BOUTONS PARTOUT (Steve 2026-12-05 14:04) : chaque option de
+   l'interface = gros bouton bien visible, facile a toucher (mobile aussi).
+   Minimum : hauteur 48 px, police >= 16 px, padding >= 12 px vertical /
+   20 px horizontal. Identite visuelle noir / blanc / rose fonce. ---- */
+button{min-height:48px;font-size:1rem}
+input[type="text"],input[type="password"],input[type="search"],input[type="email"],select,textarea{min-height:48px;font-size:1rem}
+.album-card .mini-dl,.mini-dl-off{min-height:48px;padding:12px 20px;font-size:1rem}
+#dl-list .mini-dl{min-height:48px;padding:12px 20px;font-size:1rem}
+.album-dl,#dl-albums .album-dl{min-height:48px;padding:12px 20px;font-size:1rem}
+.track-title{min-height:48px;padding:12px 20px;font-size:1rem}
+#lecteur .lecteur-piste{min-height:48px;padding:12px 20px}
+.track-listen,.dl-listen,.dl-mp3{display:inline-block;min-height:48px;padding:12px 20px;font-size:1rem;line-height:1.4;background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;text-decoration:none;font-weight:bold;cursor:pointer;font-family:inherit}
+.track-listen:hover,.dl-listen:hover,.dl-mp3:hover{background:#880E4F;border-color:#C2185B;color:#fff;text-decoration:none}
+a[href="#dl-list"]{display:inline-block;min-height:48px;padding:12px 20px;font-size:1rem;line-height:1.4;background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;text-decoration:none;font-weight:bold}
+a[href="#dl-list"]:hover{background:#880E4F;border-color:#C2185B}
+#promo-apply{min-height:48px;padding:12px 20px;font-size:1rem;background:#880E4F;border:1px solid #C2185B;border-radius:10px;color:#fff;font-weight:bold;cursor:pointer;font-family:inherit}
+#promo-apply:hover{background:#D81B60}
+#promo-code{min-height:48px;padding:12px 20px;font-size:1rem;background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;font-family:inherit}
+#dl-search{min-height:48px;padding:12px 20px;font-size:1rem;background:#111;border:1px solid #880E4F;border-radius:10px;color:#fff;font-family:inherit}
+#textes-filtre{min-height:48px;padding:12px 20px;font-size:1rem}
+.qq-controls input,.qq-controls select{min-height:48px;padding:12px 20px;font-size:1rem}
+#side-panel button,#side-panel a.eco-link{min-height:48px;padding:12px 20px;font-size:1rem}
+.lang button{min-height:48px;padding:12px 20px;font-size:1rem}
+.backlink{display:inline-block;min-height:48px;padding:12px 20px;font-size:1rem;line-height:1.4}
+.portals-bar a{display:inline-block;min-height:48px;padding:12px 20px;font-size:1rem;line-height:1.4;margin:4px 2px;border:1px solid #333;border-radius:10px;color:#fff;text-decoration:none}
+.portals-bar a:hover{border-color:#C2185B;color:#fff}
+nav a{display:inline-block;min-height:48px;padding:12px 20px;font-size:1rem;line-height:1.4;margin:4px 8px;border:1px solid #333;border-radius:10px}
+footer a{display:inline-block;min-height:48px;padding:12px 20px;font-size:1rem;line-height:1.4;margin:4px}
+.share-btn{min-height:48px;font-size:1rem}
+#dl-list .song-sel{width:28px;height:28px}
+#dl-list .dl-row{padding:12px 20px}
+.fame-pin-btn,.fame-pin-btn-small{min-height:48px;padding:12px 20px;font-size:1rem}
+.fame-pin-input{min-height:48px;padding:12px 20px;font-size:1rem}
+.fame-pin-key{height:48px;min-height:48px}
+#lecteur-progress{padding:18px 0}
+#lecteur-volume{height:48px}
+.skip-link:focus{padding:12px 20px;min-height:48px}
+
+/* M5 (audit gros boutons) : agrandissement supplementaire sur mobile. */
+@media (max-width:600px){
+  nav a,.portals-bar a{min-height:52px;padding:14px 20px}
+  .track-listen,.dl-listen,.dl-mp3{min-height:52px;padding:14px 20px}
+  #dl-list .mini-dl{min-height:52px;padding:14px 20px}
+  .album-card .mini-dl,.mini-dl-off{min-height:52px;padding:14px 20px}
+  .track-title{min-height:52px;padding:14px 20px}
+  #promo-apply,#promo-code{min-height:52px}
+  .fame-pin-btn,.fame-pin-btn-small{min-height:52px}
+}
+/* m3 (audit gros boutons) : titres des 3 albums sans pochette = vrais boutons. */
+.album-card h3.cover-toggle{display:inline-block;min-height:48px;padding:12px 20px;border:1px solid #880E4F;border-radius:10px}
+/* m5 (audit gros boutons) : contraste des boutons desactives. */
+.mini-dl-off{color:#aaa}
+/* Boutons lecteur video / instrumentaux : memes minimums. */
+.song-player .load-player,.official-videos .sound-btn{min-height:48px;padding:12px 20px;font-size:1rem}
+</style>
 </head>
-<body class="chikas">
-<header class="site-header">
-  <nav class="main-nav">
-    <a href="https://thefamecorporation.github.io/r3rproduction/" class="brand">R3R Production</a>
-    <ul>
-      <li><a href="https://thefamecorporation.github.io/famesoftware/" data-fr="Fame Software" data-en="Fame Software">Fame Software</a></li>
-      <li><a href="https://thefamecorporation.github.io/thefamecorporation/" data-fr="The Fame Corporation" data-en="The Fame Corporation">The Fame Corporation</a></li>
-      <li><a href="https://thefamecorporation.github.io/r3rproduction/" data-fr="R3R Production" data-en="R3R Production">R3R Production</a></li>
-      <li><a href="https://thefamecorporation.github.io/stevefame/" data-fr="Steve Fame" data-en="Steve Fame">Steve Fame</a></li>
-    </ul>
-    <button class="lang-toggle" type="button" data-lang="fr">EN</button>
-  </nav>
-  <div class="hero">
-    <img src="assets/chikas-photo.jpg" alt="Chikas" style="display:block;max-width:320px;width:100%;height:auto;border-radius:8px;">
-    <h1 data-fr="Tout sur Chikas" data-en="All About Chikas">Tout sur Chikas</h1>
-    <p class="tagline" data-fr="Artiste IA — personnage inspiré de la vie d'une amie de Steve." data-en="AI artist — character inspired by the life of a friend of Steve.">Artiste IA — personnage inspiré de la vie d'une amie de Steve.</p>
-  </div>
+<body>
+<a href="#contenu" class="skip-link" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
+<noscript><p style="text-align:center;padding:12px;background:#880E4F;color:#fff;font-weight:bold;margin:0"><span data-fr="JavaScript est désactivé : le lecteur, les téléchargements MP3 et le changement de langue nécessitent JavaScript." data-en="JavaScript is disabled: the player, MP3 downloads and language switching require JavaScript.">JavaScript est désactivé : le lecteur, les téléchargements MP3 et le changement de langue nécessitent JavaScript.</span></p></noscript>
+<div id="top-banner"><img src="assets/header.jpg" alt="Chikas — EP FUSION PURE" width="2352" height="1008"></div>
+<button id="menu-btn" aria-label="Menu" onclick="toggleMenu()"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+<div id="menu-overlay" onclick="closeMenu()"></div>
+<aside id="side-panel" aria-label="Sections">
+<h2 data-fr="Sections" data-en="Sections">Sections</h2>
+<button data-section="accueil" class="active" onclick="showSection('accueil')" data-fr="Accueil" data-en="Home">Accueil</button>
+<button data-section="biographie" onclick="showSection('biographie')" data-fr="Biographie" data-en="Biography">Biographie</button>
+<button data-section="booking" onclick="showSection('booking')" data-fr="Booking" data-en="Booking">Booking</button>
+<button data-section="musique" onclick="showSection('musique')" data-fr="Musique" data-en="Music">Musique</button>
+<button data-section="chiffres" onclick="showSection('chiffres')" data-fr="En chiffres" data-en="In numbers">En chiffres</button>
+<button data-section="top5" onclick="showSection('top5')" data-fr="Top 5" data-en="Top 5">Top 5</button>
+<button data-section="realisations" onclick="showSection('realisations')" data-fr="Réalisations" data-en="Achievements">Réalisations</button>
+<button data-section="discographie" onclick="showSection('discographie')" data-fr="Discographie" data-en="Discography">Discographie</button>
+<button data-section="textes" onclick="showSection('textes')" data-fr="Textes" data-en="Lyrics">Textes</button>
+<button data-section="lecteur" onclick="showSection('lecteur')" data-fr="Lecteur" data-en="Player">Lecteur</button>
+<button data-section="videos" onclick="showSection('videos')" data-fr="Vidéos" data-en="Videos">Vidéos</button>
+<button data-section="photos" onclick="showSection('photos')" data-fr="Photos" data-en="Photos">Photos</button>
+<button data-section="label" onclick="showSection('label')" data-fr="Le label" data-en="The label">Le label</button>
+<button data-section="liens" onclick="showSection('liens')" data-fr="Liens" data-en="Links">Liens</button>
+<button data-section="partager" onclick="showSection('partager')" data-fr="Partager" data-en="Share">Partager</button>
+<button data-section="omega-ai" onclick="showSection('omega-ai')" data-fr="OMEGA AI" data-en="OMEGA AI">OMEGA AI</button>
+<button data-section="connecteurs" onclick="showSection('connecteurs')" data-fr="Multi-connecteurs" data-en="Multi-connectors">Multi-connecteurs</button>
+<h2 data-fr="Écosystème" data-en="Ecosystem">Écosystème</h2>
+<a class="eco-link" href="https://thefamecorporation.github.io/omega-ai">OMEGA AI</a>
+<a class="eco-link" href="https://thefamecorporation.github.io/relay">Relay</a>
+<a class="eco-link" href="https://thefamecorporation.github.io/marketpulse">MarketPulse</a>
+<a class="eco-link" href="https://thefamecorporation.github.io/business-ultimum">Business Ultimum</a>
+<a class="eco-link" href="https://thefamecorporation.github.io/bunkers-os-zeta">Bunkers OS Zeta</a>
+<a class="eco-link" href="https://thefamecorporation.github.io/wb1">WB1</a>
+<a class="eco-link" href="https://thefamecorporation.github.io/thefamecorporation">The Fame Corporation</a>
+<a class="eco-link" href="https://thefamecorporation.github.io/r3rproduction">R3R Production</a>
+<a class="eco-link" href="https://thefamecorporation.github.io/famesoftware">Fame Software</a>
+<a class="eco-link" href="../chikas/">Chikas</a>
+</aside>
+<div class="wrap">
+<div class="lang"><button id="btn-fr" class="active" onclick="setLang('fr')">FR</button><button id="btn-en" onclick="setLang('en')">EN</button></div>
+<header>
+<a class="backlink" href="https://thefamecorporation.github.io/r3rproduction">← R3R Production</a>
+<img class="photo" src="assets/chikas-photo.jpg" alt="Chikas — illustration officielle" width="1584" height="1616">
+<h1>CHIKAS</h1>
+<p class="tagline" data-fr="Artiste R3R Production — EP FUSION PURE" data-en="R3R Production artist — FUSION PURE EP">Artiste R3R Production — EP FUSION PURE</p>
 </header>
+<nav>
+<a href="#biographie" onclick="showSection('biographie');return false;" data-fr="Biographie" data-en="Biography">Biographie</a>
+<a href="#booking" onclick="showSection('booking');return false;" data-fr="Booking" data-en="Booking">Booking</a>
+<a href="#musique" onclick="showSection('musique');return false;" data-fr="Musique" data-en="Music">Musique</a>
+<a href="#chiffres" onclick="showSection('chiffres');return false;" data-fr="En chiffres" data-en="In numbers">En chiffres</a>
+<a href="#top5" onclick="showSection('top5');return false;" data-fr="Top 5" data-en="Top 5">Top 5</a>
+<a href="#realisations" onclick="showSection('realisations');return false;" data-fr="Réalisations" data-en="Achievements">Réalisations</a>
+<a href="#discographie" onclick="showSection('discographie');return false;" data-fr="Discographie" data-en="Discography">Discographie</a>
+<a href="#textes" onclick="showSection('textes');return false;" data-fr="Textes" data-en="Lyrics">Textes</a>
+<a href="#lecteur" onclick="showSection('lecteur');return false;" data-fr="Lecteur" data-en="Player">Lecteur</a>
+<a href="#videos" onclick="showSection('videos');return false;" data-fr="Vidéos" data-en="Videos">Vidéos</a>
+<a href="#photos" onclick="showSection('photos');return false;" data-fr="Photos" data-en="Photos">Photos</a>
+<a href="#label" onclick="showSection('label');return false;" data-fr="Le label" data-en="The label">Le label</a>
+<a href="#liens" onclick="showSection('liens');return false;" data-fr="Liens" data-en="Links">Liens</a>
+</nav>
+<div class="portals-bar" style="text-align:center;padding:8px 0"><span data-fr="Nos portails : " data-en="Our portals: ">Nos portails : </span><a href="https://thefamecorporation.github.io/famesoftware">Fame Software</a> · <a href="https://thefamecorporation.github.io/thefamecorporation">The Fame Corporation</a> · <a href="https://thefamecorporation.github.io/r3rproduction">R3R Production</a> · <a href="https://thefamecorporation.github.io/stevefame">Steve Fame</a> · <a href="../chikas/">Chikas</a> · <a href="../elpadredelacornus/">El-Padré de la Cornus</a> · <a href="../kingcognacbear/">King Cognac Bear</a> · <a href="../ftn/">F.T.N.</a> · <a href="../famestyle/">Fame Style</a></div>
+<main id="contenu">
+<nav class="sommaire" aria-label="Sommaire" style="text-align:center;padding:10px 0"><strong data-fr="Sommaire" data-en="Contents">Sommaire</strong> : <a href="#biographie" onclick="showSection('biographie');return false;" data-fr="Biographie" data-en="Biography">Biographie</a> · <a href="#booking" onclick="showSection('booking');return false;" data-fr="Booking" data-en="Booking">Booking</a> · <a href="#musique" onclick="showSection('musique');return false;" data-fr="Musique" data-en="Music">Musique</a> · <a href="#chiffres" onclick="showSection('chiffres');return false;" data-fr="En chiffres" data-en="In numbers">En chiffres</a> · <a href="#top5" onclick="showSection('top5');return false;" data-fr="Top 5" data-en="Top 5">Top 5</a> · <a href="#realisations" onclick="showSection('realisations');return false;" data-fr="Réalisations" data-en="Achievements">Réalisations</a> · <a href="#discographie" onclick="showSection('discographie');return false;" data-fr="Discographie" data-en="Discography">Discographie</a> · <a href="#textes" onclick="showSection('textes');return false;" data-fr="Textes" data-en="Lyrics">Textes</a> · <a href="#lecteur" onclick="showSection('lecteur');return false;" data-fr="Lecteur" data-en="Player">Lecteur</a> · <a href="#videos" onclick="showSection('videos');return false;" data-fr="Vidéos" data-en="Videos">Vidéos</a> · <a href="#photos" onclick="showSection('photos');return false;" data-fr="Photos" data-en="Photos">Photos</a> · <a href="#label" onclick="showSection('label');return false;" data-fr="Le label" data-en="The label">Le label</a> · <a href="#liens" onclick="showSection('liens');return false;" data-fr="Liens" data-en="Links">Liens</a></nav>
+<div class="hero page-section active" id="accueil">
+<p class="kicker">R3R Production</p>
+<h2 data-fr="FUSION PURE — l'EP de Chikas" data-en="FUSION PURE — Chikas' EP">FUSION PURE — l'EP de Chikas</h2>
+<p data-fr="EP de 5 titres, sorti le vendredi 4 décembre 2026 — une moitié de la double sortie R3R Production, avec l'album Zone du Gourou d'El-Padré de la Cornus." data-en="5-track EP, out Friday, December 4, 2026 — one half of the R3R Production double release, with El-Padré de la Cornus' album Zone du Gourou.">EP de 5 titres, sorti le vendredi 4 décembre 2026 — une moitié de la double sortie R3R Production, avec l'album Zone du Gourou d'El-Padré de la Cornus.</p>
+<p><span class="accent" data-fr="Single « Fusion Pure » déjà sorti le 29 nov. 2026" data-en="Single “Fusion Pure” already out Nov. 29, 2026">Single « Fusion Pure » déjà sorti le 29 nov. 2026</span></p>
+<p><span data-fr="Distributeur (30 derniers jours) : ~0 écoutes · 0 € — l'EP vient de sortir, les chiffres arrivent." data-en="Distributor (last 30 days): ~0 plays · €0 — the EP just came out, numbers are coming.">Distributeur (30 derniers jours) : ~0 écoutes · 0 € — l'EP vient de sortir, les chiffres arrivent.</span></p>
+</div>
+<section id="biographie" class="page-section">
+<h2 class="sec" data-fr="Biographie" data-en="Biography">Biographie</h2>
+<div class="card">
+<p><strong>Chikas</strong> <span data-fr="est une artiste R3R Production, le label de The Fame Corporation." data-en="is an R3R Production artist, the label of The Fame Corporation.">est une artiste R3R Production, le label de The Fame Corporation.</span></p>
+<p><span class="accent" data-fr="Artiste IA" data-en="AI artist">Artiste IA</span> — <span data-fr="son personnage est inspiré de la vie d'une amie de Steve." data-en="her persona is inspired by the life of a friend of Steve.">son personnage est inspiré de la vie d'une amie de Steve.</span></p>
+<p data-fr="Instrumentaux IA par Steve, paroles inspirées par sa colocataire — 50 % des redevances lui sont réservées." data-en="AI instrumentals by Steve, lyrics inspired by his roommate — 50% of royalties are reserved for her.">Instrumentaux IA par Steve, paroles inspirées par sa colocataire — 50 % des redevances lui sont réservées.</p>
+<p data-fr="Aucune entrevue possible (artiste IA)." data-en="No interview possible (AI artist).">Aucune entrevue possible (artiste IA).</p>
+<p style="font-size:.9rem;color:#ccc"><span data-fr="Photo de profil : illustration officielle de Chikas. Sa photo Spotify a été vérifiée en direct le 6 déc. 2026 (artiste Spotify 2oetbE6xJV9tkdKLAf3Dzu — EP FUSION PURE) — voir la section Photos." data-en="Profile photo: Chikas' official illustration. Her Spotify photo was verified live on Dec. 6, 2026 (Spotify artist 2oetbE6xJV9tkdKLAf3Dzu — FUSION PURE EP) — see the Photos section.">Photo de profil : illustration officielle de Chikas. Sa photo Spotify a été vérifiée en direct le 6 déc. 2026 (artiste Spotify 2oetbE6xJV9tkdKLAf3Dzu — EP FUSION PURE) — voir la section Photos.</span></p>
+</div>
+</section>
+<section id="booking" class="page-section">
+<h2 class="sec" data-fr="Booking" data-en="Booking">Booking</h2>
+<div class="card">
+<p class="note-bientot" data-fr="Booking — Bientôt disponible." data-en="Booking — Coming soon.">Booking — Bientôt disponible.</p>
+<p data-fr="Aucune date ni aucun tarif de spectacle n'est confirmé pour Chikas pour l'instant. Pour toute demande de spectacle, contactez le label R3R Production." data-en="No show date or rate is confirmed for Chikas yet. For any booking inquiry, contact the R3R Production label.">Aucune date ni aucun tarif de spectacle n'est confirmé pour Chikas pour l'instant. Pour toute demande de spectacle, contactez le label R3R Production.</p>
+<p><a href="https://thefamecorporation.github.io/r3rproduction" target="_blank" rel="noopener">R3R Production — le portail du label</a></p>
+</div>
+</section>
+<section id="musique" class="page-section">
+<h2 class="sec" data-fr="Musique — l'EP FUSION PURE" data-en="Music — the FUSION PURE EP">Musique — l'EP FUSION PURE</h2>
+<div class="card">
+<p data-fr="Seules les chansons masterisées et disponibles sont présentées ici : les 5 titres de l'EP FUSION PURE, sorti le 4 décembre 2026." data-en="Only mastered songs that are available are presented here: the 5 tracks of the FUSION PURE EP, released December 4, 2026.">Seules les chansons masterisées et disponibles sont présentées ici : les 5 titres de l'EP FUSION PURE, sorti le 4 décembre 2026.</p>
+<p><span class="accent" data-fr="Écouter l'EP — Spotify :" data-en="Listen to the EP — Spotify:">Écouter l'EP — Spotify :</span></p>
+<iframe class="spotify-embed" src="https://open.spotify.com/embed/album/4mp62mRnZS1k0TRY7uHm1J" allow="encrypted-media" loading="lazy" title="Chikas — FUSION PURE (Spotify)"></iframe>
+<p><a class="btn" href="https://open.spotify.com/album/4mp62mRnZS1k0TRY7uHm1J" target="_blank" rel="noopener" data-fr="Écouter l'EP sur Spotify" data-en="Listen to the EP on Spotify">Écouter l'EP sur Spotify</a></p>
+<p><span class="accent" data-fr="YouTube — « Fusion Pure » (chaîne Topic) :" data-en="YouTube — “Fusion Pure” (Topic channel):">YouTube — « Fusion Pure » (chaîne Topic) :</span></p>
+<div class="video-wrap"><iframe src="https://www.youtube.com/embed/rRGHAoPCdFQ" title="Chikas — Fusion Pure" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p><a class="track-link" href="https://www.youtube.com/watch?v=rRGHAoPCdFQ" target="_blank" rel="noopener">Fusion Pure — YouTube</a> <a class="track-link" href="https://www.youtube.com/channel/UCVOhSnVm5p9A3RJ3506WRjQ" target="_blank" rel="noopener">Chikas (chaîne Topic) — YouTube</a></p>
+<p style="font-size:.9rem;color:#ccc"><span data-fr="Deezer et Audiomack : à venir — aucun lien direct vérifié pour Chikas à ce jour." data-en="Deezer and Audiomack: coming soon — no verified direct link for Chikas to date.">Deezer et Audiomack : à venir — aucun lien direct vérifié pour Chikas à ce jour.</span></p>
+<p><a href="https://open.spotify.com/artist/2oetbE6xJV9tkdKLAf3Dzu" target="_blank" rel="noopener">Spotify — Chikas</a></p>
+</div>
+</section>
+<section id="chiffres" class="page-section">
+<h2 class="sec" data-fr="En chiffres" data-en="In numbers">En chiffres</h2>
+<div class="card" id="ecoutes-direct">
+<h3 class="sec" style="text-align:center" data-fr="Écoutes du portail en direct" data-en="Live portal plays">Écoutes du portail en direct</h3>
+<p style="text-align:center"><span class="accent" id="ecoutes-direct-total" style="font-size:2.6rem">0</span></p>
+<p style="text-align:center"><span data-fr="dont" data-en="including">dont</span> <span id="ecoutes-direct-aujourdhui">—</span> <span data-fr="aujourd’hui" data-en="today">aujourd’hui</span></p>
+<p style="text-align:center;font-size:.85rem;color:#ccc"><span id="ecoutes-direct-maj">Mis à jour à l’instant.</span></p>
+<p id="ecoutes-direct-statut" style="text-align:center;font-size:.85rem;color:#ccc;display:none"><span data-fr="Mise à jour en pause — dernière valeur connue affichée." data-en="Live update paused — showing the last known value.">Mise à jour en pause — dernière valeur connue affichée.</span></p>
+<p style="text-align:center;font-size:.85rem;color:#ccc"><span data-fr="Compteur du portail : lectures du lecteur 45 tours comptées par le serveur, à partir de 0 — aucun total « de tous les temps » connu pour Chikas. Le compteur en direct n'est pas encore branché côté serveur (route /api/listens/total absente, serveur v1.3.39, vérifié le 6 déc. 2026) : il affichera les lectures du portail dès que la route existera. Aucune lecture n'est comptée localement en attendant." data-en="Portal counter: plays from the 45 RPM player counted by the server, starting at 0 — no known all-time total for Chikas. The live counter is not wired server-side yet (route /api/listens/total missing, server v1.3.39, verified Dec. 6, 2026): it will show portal plays once the route exists. No plays are counted locally in the meantime.">Compteur du portail : lectures du lecteur 45 tours comptées par le serveur, à partir de 0 — aucun total « de tous les temps » connu pour Chikas. Le compteur en direct n'est pas encore branché côté serveur (route /api/listens/total absente, serveur v1.3.39, vérifié le 6 déc. 2026) : il affichera les lectures du portail dès que la route existera. Aucune lecture n'est comptée localement en attendant.</span></p>
+</div>
+<div class="card" id="distributeur-30-jours">
+<h3 class="sec" style="text-align:center" data-fr="Distributeur — 30 derniers jours" data-en="Distributor — last 30 days">Distributeur — 30 derniers jours</h3>
+<p style="text-align:center"><span data-fr="Free Music Distribution — données à jour au 1er déc. 2026 (vérifiées le 5 déc. 2026). Fenêtre de 30 jours uniquement : ces chiffres ne sont pas des totaux « de tous les temps »." data-en="Free Music Distribution — data current as of Dec. 1, 2026 (verified Dec. 5, 2026). 30-day window only: these figures are not all-time totals.">Free Music Distribution — données à jour au 1er déc. 2026 (vérifiées le 5 déc. 2026). Fenêtre de 30 jours uniquement : ces chiffres ne sont pas des totaux « de tous les temps ».</span></p>
+<table>
+<tr><th data-fr="Artiste" data-en="Artist">Artiste</th><th data-fr="Compteur total (de tous les temps)" data-en="Total counter (all-time)">Compteur total (de tous les temps)</th><th data-fr="30 derniers jours — écoutes" data-en="Last 30 days — plays">30 derniers jours — écoutes</th><th data-fr="UGC 30 j — vues" data-en="UGC 30 d — views">UGC 30 j — vues</th><th data-fr="Revenus (distributeur)" data-en="Revenue (distributor)">Revenus (distributeur)</th><th data-fr="Source / statut" data-en="Source / status">Source / statut</th></tr>
+<tr><td><strong>Chikas</strong></td><td><strong><span id="compteur-chikas">—</span></strong></td><td><strong><span id="distributeur-30j-chikas">~0</span></strong></td><td><strong><span id="distributeur-ugc-chikas">—</span></strong></td><td><strong><span id="distributeur-revenus-chikas">0 €</span></strong></td><td><span data-fr="pas de total « de tous les temps » connu ; 30 jours : Free Music Distribution (données à jour au 1er déc. 2026) — Fusion Pure : 8 écoutes sur 7 jours ; aucune donnée UGC affichée par le distributeur ; catalogue : 2 sorties." data-en="no known all-time total; 30 days: Free Music Distribution (data current as of Dec. 1, 2026) — Fusion Pure: 8 plays over 7 days; no UGC data shown by the distributor; catalogue: 2 releases.">pas de total « de tous les temps » connu ; 30 jours : Free Music Distribution (données à jour au 1er déc. 2026) — Fusion Pure : 8 écoutes sur 7 jours ; aucune donnée UGC affichée par le distributeur ; catalogue : 2 sorties.</span></td></tr>
+</table>
+<p style="text-align:center;font-size:.85rem;color:#ccc"><span data-fr="L'EP FUSION PURE est sorti le 4 déc. 2026, après la période de 30 jours du relevé — les chiffres du prochain relevé distributeur diront ses premières écoutes." data-en="The FUSION PURE EP came out Dec. 4, 2026, after the 30-day reading period — the next distributor reading will show its first plays.">L'EP FUSION PURE est sorti le 4 déc. 2026, après la période de 30 jours du relevé — les chiffres du prochain relevé distributeur diront ses premières écoutes.</span></p>
+</div>
+<table>
+<tr><th data-fr="Repère" data-en="Figure">Repère</th><th data-fr="Chiffre" data-en="Number">Chiffre</th><th data-fr="Détail" data-en="Detail">Détail</th></tr>
+<tr><td><strong data-fr="EP FUSION PURE" data-en="FUSION PURE EP">EP FUSION PURE</strong></td><td><strong>5</strong></td><td><span data-fr="titres — 13 min 19 s — sorti le 4 déc. 2026, © ℗ 2026 R3R Production" data-en="tracks — 13 min 19 s — released Dec. 4, 2026, © ℗ 2026 R3R Production">titres — 13 min 19 s — sorti le 4 déc. 2026, © ℗ 2026 R3R Production</span></td></tr>
+<tr><td><strong>Spotify</strong></td><td><strong>1</strong></td><td><span data-fr="auditeur mensuel (relevé Spotify, 6 déc. 2026)" data-en="monthly listener (Spotify reading, Dec. 6, 2026)">auditeur mensuel (relevé Spotify, 6 déc. 2026)</span></td></tr>
+<tr><td><strong data-fr="Single « Fusion Pure »" data-en="“Fusion Pure” single">Single « Fusion Pure »</strong></td><td><strong>8</strong></td><td><span data-fr="écoutes sur 7 jours (distributeur, vérifié 5 déc. 2026)" data-en="plays over 7 days (distributor, verified Dec. 5, 2026)">écoutes sur 7 jours (distributeur, vérifié 5 déc. 2026)</span></td></tr>
+<tr><td><strong data-fr="MP3 remasterisés" data-en="Remastered MP3s">MP3 remasterisés</strong></td><td><strong>5</strong></td><td><span data-fr="titres vérifiés en ligne (4 déc. 2026, revérifiés 6 déc. 2026 — HTTP 200)" data-en="tracks verified online (Dec. 4, 2026, re-checked Dec. 6, 2026 — HTTP 200)">titres vérifiés en ligne (4 déc. 2026, revérifiés 6 déc. 2026 — HTTP 200)</span></td></tr>
+</table>
+</section>
+<section id="top5" class="page-section">
+<h2 class="sec" data-fr="Top 5" data-en="Top 5">Top 5</h2>
+<div class="card">
+<p><span class="accent" data-fr="Top 5 — les 5 titres de l'EP FUSION PURE :" data-en="Top 5 — the 5 tracks of the FUSION PURE EP:">Top 5 — les 5 titres de l'EP FUSION PURE :</span></p>
+<p><span data-fr="Classement par écoutes à venir : le distributeur ne ventile pas encore les écoutes par titre pour Chikas (30 jours : ~0 écoutes au total). Seul chiffre par titre vérifié : « Fusion Pure » — 8 écoutes sur 7 jours (distributeur). Les 5 titres sont donc présentés dans l'ordre de l'EP, sans ordre de popularité inventé." data-en="Plays-based ranking coming: the distributor does not break down plays per track for Chikas yet (30 days: ~0 plays in total). Only verified per-track figure: “Fusion Pure” — 8 plays over 7 days (distributor). The 5 tracks are therefore shown in EP order, with no invented popularity order.">Classement par écoutes à venir : le distributeur ne ventile pas encore les écoutes par titre pour Chikas (30 jours : ~0 écoutes au total). Seul chiffre par titre vérifié : « Fusion Pure » — 8 écoutes sur 7 jours (distributeur). Les 5 titres sont donc présentés dans l'ordre de l'EP, sans ordre de popularité inventé.</span></p>
+<table>
+<tr><th>#</th><th data-fr="Titre" data-en="Track">Titre</th><th data-fr="Durée" data-en="Length">Durée</th><th data-fr="Écoutes vérifiées" data-en="Verified plays">Écoutes vérifiées</th><th data-fr="Écouter" data-en="Listen">Écouter</th></tr>
+<tr><td>1</td><td>Fusion Pure</td><td>2:29</td><td>8 <span data-fr="(7 jours, distributeur)" data-en="(7 days, distributor)">(7 jours, distributeur)</span></td><td><a href="https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P" target="_blank" rel="noopener">Spotify</a> · <a href="https://www.youtube.com/watch?v=rRGHAoPCdFQ" target="_blank" rel="noopener">YouTube</a></td></tr>
+<tr><td>2</td><td>Loin de ton Ombre</td><td>2:19</td><td>—</td><td><a href="https://open.spotify.com/track/6gz4UMr7vyQOacJTKkBwdS" target="_blank" rel="noopener">Spotify</a></td></tr>
+<tr><td>3</td><td>Douce Psychose</td><td>2:44</td><td>—</td><td><a href="https://open.spotify.com/track/5tHfViSYuksHX76P57WwO3" target="_blank" rel="noopener">Spotify</a></td></tr>
+<tr><td>4</td><td>Tous des Cons</td><td>2:38</td><td>—</td><td><a href="https://open.spotify.com/track/4ZIci7M7iV54Ooy28zK0nn" target="_blank" rel="noopener">Spotify</a></td></tr>
+<tr><td>5</td><td>Ce soir c'est Nous</td><td>3:07</td><td>—</td><td><a href="https://open.spotify.com/track/1gIlvgtFCJIg5S5VejelVr" target="_blank" rel="noopener">Spotify</a></td></tr>
+</table>
+<p style="font-size:.9rem;color:#ccc"><span data-fr="« — » = aucune écoute vérifiée par titre à ce jour, jamais un chiffre inventé. Mise à jour au prochain relevé distributeur." data-en="“—” = no verified per-track plays to date, never an invented figure. Updated at the next distributor reading.">« — » = aucune écoute vérifiée par titre à ce jour, jamais un chiffre inventé. Mise à jour au prochain relevé distributeur.</span></p>
+</div>
+</section>
+<section id="realisations" class="page-section">
+<h2 class="sec" data-fr="Réalisations" data-en="Achievements">Réalisations</h2>
+<div class="card">
+<h3 data-fr="EP FUSION PURE — 4 décembre 2026" data-en="FUSION PURE EP — December 4, 2026">EP FUSION PURE — 4 décembre 2026</h3>
+<p data-fr="Premier EP de Chikas : 5 titres, 13 min 19 s, © ℗ 2026 R3R Production — une moitié de la double sortie R3R Production du 4 décembre 2026, avec l'album Zone du Gourou d'El-Padré de la Cornus. EP en ligne sur Spotify, vérifié le jour de la sortie." data-en="Chikas' debut EP: 5 tracks, 13 min 19 s, © ℗ 2026 R3R Production — one half of the R3R Production double release of December 4, 2026, with El-Padré de la Cornus' album Zone du Gourou. EP online on Spotify, verified on release day.">Premier EP de Chikas : 5 titres, 13 min 19 s, © ℗ 2026 R3R Production — une moitié de la double sortie R3R Production du 4 décembre 2026, avec l'album Zone du Gourou d'El-Padré de la Cornus. EP en ligne sur Spotify, vérifié le jour de la sortie.</p>
+</div>
+<div class="card">
+<h3 data-fr="Single « Fusion Pure » — 29 novembre 2026" data-en="“Fusion Pure” single — November 29, 2026">Single « Fusion Pure » — 29 novembre 2026</h3>
+<p data-fr="Titre d'ouverture de l'EP, sorti en single 5 jours avant l'EP — 8 écoutes sur 7 jours au distributeur (vérifié 5 déc. 2026), vidéo sur la chaîne YouTube Topic de Chikas." data-en="The EP's opening track, released as a single 5 days before the EP — 8 plays over 7 days at the distributor (verified Dec. 5, 2026), video on Chikas' YouTube Topic channel.">Titre d'ouverture de l'EP, sorti en single 5 jours avant l'EP — 8 écoutes sur 7 jours au distributeur (vérifié 5 déc. 2026), vidéo sur la chaîne YouTube Topic de Chikas.</p>
+</div>
+<div class="card">
+<h3 data-fr="5 MP3 remasterisés vérifiés en ligne" data-en="5 remastered MP3s verified online">5 MP3 remasterisés vérifiés en ligne</h3>
+<p data-fr="Les 5 titres de l'EP en MP3 remasterisés, vérifiés en ligne le 4 décembre 2026 et revérifiés le 6 décembre 2026 — disponibles au téléchargement sur ce portail (0,50 $ CA le titre, 1,79 $ CA l'EP complet)." data-en="All 5 EP tracks as remastered MP3s, verified online December 4, 2026 and re-checked December 6, 2026 — available to download on this portal (CA $0.50 per track, CA $1.79 for the full EP).">Les 5 titres de l'EP en MP3 remasterisés, vérifiés en ligne le 4 décembre 2026 et revérifiés le 6 décembre 2026 — disponibles au téléchargement sur ce portail (0,50 $ CA le titre, 1,79 $ CA l'EP complet).</p>
+</div>
+<div class="card">
+<h3 data-fr="EP non explicite" data-en="Non-explicit EP">EP non explicite</h3>
+<p data-fr="EP FUSION PURE confirmé non explicite par Steve (5 déc. 2026) : sa pochette reste sans étiquette « Explicit »." data-en="FUSION PURE EP confirmed non-explicit by Steve (Dec. 5, 2026): its cover stays without an “Explicit” label.">EP FUSION PURE confirmé non explicite par Steve (5 déc. 2026) : sa pochette reste sans étiquette « Explicit ».</p>
+</div>
+</section>
+<section id="discographie" class="page-section">
+<h2 class="sec" data-fr="Discographie — l'EP" data-en="Discography — the EP">Discographie — l'EP</h2>
+<div class="card">
+<p data-fr="La discographie de Chikas : un seul EP pour l'instant — FUSION PURE (5 titres, 4 déc. 2026). Clique sur la pochette pour ouvrir l'EP, puis sur un titre pour l'écouter dans le lecteur 45 tours." data-en="Chikas' discography: a single EP so far — FUSION PURE (5 tracks, Dec. 4, 2026). Click the cover to open the EP, then a track title to hear it in the 45 RPM player.">La discographie de Chikas : un seul EP pour l'instant — FUSION PURE (5 titres, 4 déc. 2026). Clique sur la pochette pour ouvrir l'EP, puis sur un titre pour l'écouter dans le lecteur 45 tours.</p>
+<p data-fr="Chaque chanson disponible en MP3 remasterisé a son bouton « Télécharger » sous son titre — 0,50 $ CA la chanson. Le paiement (PayPal) n’est pas encore branché : les boutons affichent « Paiement bientôt disponible » au clic, et aucun fichier n’est distribué gratuitement — sauf avec un code promo valide (téléchargements gratuits et illimités). Un seul lecteur joue à la fois : lancer un autre lecteur arrête celui en cours." data-en="Every song available as a remastered MP3 has its “Download” button under its title — $0.50 CAD per song. Payment (PayPal) is not connected yet: the buttons show “Payment coming soon” when clicked, and no file is given away for free — except with a valid promo code (free unlimited downloads). Only one player plays at a time: starting another player stops the one in progress.">Chaque chanson disponible en MP3 remasterisé a son bouton « Télécharger » sous son titre — 0,50 $ CA la chanson. Le paiement (PayPal) n’est pas encore branché : les boutons affichent « Paiement bientôt disponible » au clic, et aucun fichier n’est distribué gratuitement — sauf avec un code promo valide (téléchargements gratuits et illimités). Un seul lecteur joue à la fois : lancer un autre lecteur arrête celui en cours.</p>
+</div>
+<div class="album-grid">
+<article class="album-card">
+<span class="cover-wrap"><img src="assets/fusion-pure-cover.jpg" alt="Chikas — FUSION PURE (pochette)" width="2048" height="2048" loading="lazy"></span>
+<h3>FUSION PURE</h3>
+<p><span data-fr="EP — 4 déc. 2026 — 5 titres, 13 min 19 s — © ℗ 2026 R3R Production" data-en="EP — Dec. 4, 2026 — 5 tracks, 13 min 19 s — © ℗ 2026 R3R Production">EP — 4 déc. 2026 — 5 titres, 13 min 19 s — © ℗ 2026 R3R Production</span></p>
+<ol class="tracks">
+<li><button type="button" class="track-title" data-mid="chikas-fusion-pure" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3">Fusion Pure</button><span class="track-dur">2:29</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Fusion Pure">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+<li><button type="button" class="track-title" data-mid="chikas-loin-de-ton-ombre" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/loin-de-ton-ombre.mp3">Loin de ton Ombre</button><span class="track-dur">2:19</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/loin-de-ton-ombre.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Loin de ton Ombre">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+<li><button type="button" class="track-title" data-mid="chikas-douce-psychose" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/douce-psychose.mp3">Douce Psychose</button><span class="track-dur">2:44</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/douce-psychose.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Douce Psychose">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+<li><button type="button" class="track-title" data-mid="chikas-tous-des-cons" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/tous-des-cons.mp3">Tous des Cons</button><span class="track-dur">2:38</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/tous-des-cons.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Tous des Cons">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+<li><button type="button" class="track-title" data-mid="chikas-ce-soir-c-est-nous" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/ce-soir-c-est-nous.mp3">Ce soir c'est Nous</button><span class="track-dur">3:07</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/ce-soir-c-est-nous.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Ce soir c'est Nous">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+</ol>
+<div class="album-dl-wrap"><button type="button" class="album-dl dl-btn" data-fr="Télécharger l'EP complet — 1,79 $ CA" data-en="Download the full EP — CA $1.79" data-item="EP FUSION PURE (5 titres)">Télécharger l'EP complet — 1,79 $ CA</button><p id="dl-msg-ep" class="dl-msg" role="status" hidden></p></div>
+</article>
+</div>
+<div class="card" id="tarifs-mp3">
+<h2 data-fr="Tarifs MP3" data-en="MP3 prices">Tarifs MP3</h2>
+<p style="margin:0 0 6px;font-size:1.15rem;font-weight:700" data-fr="Chansons en MP3 remasterisé" data-en="Remastered MP3 songs">Chansons en MP3 remasterisé</p>
+<p data-fr="Chanson seule : 0,50 $ CA. EP complet (5 titres) : 1,79 $ CA. Les MP3 sont les mêmes fichiers que sur le portail R3R Production (même source, aucun doublon)." data-en="Single track: $0.50 CAD. Full EP (5 tracks): $1.79 CAD. The MP3s are the same files as on the R3R Production portal (same source, no duplicates).">Chanson seule : 0,50 $ CA. EP complet (5 titres) : 1,79 $ CA. Les MP3 sont les mêmes fichiers que sur le portail R3R Production (même source, aucun doublon).</p>
+<ul class="pricing">
+<li data-fr="Chanson seule : 0,50 $ CA" data-en="Single song: CA$0.50">Chanson seule : 0,50 $ CA</li>
+<li data-fr="Album 1 titre : 0,50 $ CA" data-en="Album, 1 track: CA$0.50">Album 1 titre : 0,50 $ CA</li>
+<li data-fr="Album 2 à 5 titres : 1,79 $ CA" data-en="Album, 2–5 tracks: CA$1.79">Album 2 à 5 titres : 1,79 $ CA</li>
+<li data-fr="Album 6 titres et plus : 4,20 $ CA" data-en="Album, 6+ tracks: CA$4.20">Album 6 titres et plus : 4,20 $ CA</li>
+<li data-fr="Forfait 5 chansons : 1,79 $ CA" data-en="5-song bundle: CA$1.79">Forfait 5 chansons : 1,79 $ CA</li>
+<li data-fr="Forfait 25 chansons : 7,90 $ CA" data-en="25-song bundle: CA$7.90">Forfait 25 chansons : 7,90 $ CA</li>
+</ul>
+<p class="payment-note" data-fr="Paiement PayPal non branché — Paiement bientôt disponible. Aucun fichier distribué gratuitement sauf code promo valide." data-en="PayPal payment not connected yet — Payment coming soon. No file distributed for free except with a valid promo code.">Paiement PayPal non branché — Paiement bientôt disponible. Aucun fichier distribué gratuitement sauf code promo valide.</p>
+<div class="qq-controls">
+<input id="dl-search" type="search" placeholder="Rechercher un titre / Search a title" aria-label="Rechercher / Search">
+</div>
+<div class="promo-box" id="promo-box">
+<p><label for="promo-code"><span data-fr="Code promo" data-en="Promo code">Code promo</span></label>
+<input id="promo-code" type="text" autocomplete="off" placeholder="Code promo / Promo code" aria-label="Code promo / Promo code">
+<button type="button" id="promo-apply"><span data-fr="Appliquer" data-en="Apply">Appliquer</span></button></p>
+<p id="promo-msg" role="status" aria-live="polite"></p>
+</div>
+<div id="dl-list">
+<div class="song-row" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3">
+<div class="song-title">Fusion Pure</div>
+<div class="song-meta">2:29 — single, 29 nov. 2026 · <a class="track-link" href="https://www.youtube.com/watch?v=rRGHAoPCdFQ" target="_blank" rel="noopener">YouTube</a> · <a class="track-link" href="https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P" target="_blank" rel="noopener">Spotify</a></div>
+<div class="song-actions"><button type="button" class="listen-btn">▶ <span data-fr="Écouter le MP3" data-en="Listen to the MP3">Écouter le MP3</span></button><button type="button" class="dl-btn" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Fusion Pure">Télécharger MP3 — 0,50 $ CA</button></div>
+<p class="dl-msg" role="status" hidden></p>
+<div class="player-slot"></div>
+</div>
+<div class="song-row" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/loin-de-ton-ombre.mp3">
+<div class="song-title">Loin de ton Ombre</div>
+<div class="song-meta">2:19 — 4 déc. 2026</div>
+<div class="song-actions"><button type="button" class="listen-btn">▶ <span data-fr="Écouter le MP3" data-en="Listen to the MP3">Écouter le MP3</span></button><button type="button" class="dl-btn" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Loin de ton Ombre">Télécharger MP3 — 0,50 $ CA</button></div>
+<p class="dl-msg" role="status" hidden></p>
+<div class="player-slot"></div>
+</div>
+<div class="song-row" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/douce-psychose.mp3">
+<div class="song-title">Douce Psychose</div>
+<div class="song-meta">2:44 — 4 déc. 2026</div>
+<div class="song-actions"><button type="button" class="listen-btn">▶ <span data-fr="Écouter le MP3" data-en="Listen to the MP3">Écouter le MP3</span></button><button type="button" class="dl-btn" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Douce Psychose">Télécharger MP3 — 0,50 $ CA</button></div>
+<p class="dl-msg" role="status" hidden></p>
+<div class="player-slot"></div>
+</div>
+<div class="song-row" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/tous-des-cons.mp3">
+<div class="song-title">Tous des Cons</div>
+<div class="song-meta">2:38 — 4 déc. 2026</div>
+<div class="song-actions"><button type="button" class="listen-btn">▶ <span data-fr="Écouter le MP3" data-en="Listen to the MP3">Écouter le MP3</span></button><button type="button" class="dl-btn" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Tous des Cons">Télécharger MP3 — 0,50 $ CA</button></div>
+<p class="dl-msg" role="status" hidden></p>
+<div class="player-slot"></div>
+</div>
+<div class="song-row" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/ce-soir-c-est-nous.mp3">
+<div class="song-title">Ce soir c'est Nous</div>
+<div class="song-meta">3:07 — 4 déc. 2026</div>
+<div class="song-actions"><button type="button" class="listen-btn">▶ <span data-fr="Écouter le MP3" data-en="Listen to the MP3">Écouter le MP3</span></button><button type="button" class="dl-btn" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Ce soir c'est Nous">Télécharger MP3 — 0,50 $ CA</button></div>
+<p class="dl-msg" role="status" hidden></p>
+<div class="player-slot"></div>
+</div>
+</div>
+<p style="font-size:.9rem;color:#ccc"><span data-fr="Seules les chansons dont le MP3 remasterisé est prêt figurent ici : les 5 titres de FUSION PURE." data-en="Only songs whose remastered MP3 is ready appear here: the 5 tracks of FUSION PURE.">Seules les chansons dont le MP3 remasterisé est prêt figurent ici : les 5 titres de FUSION PURE.</span></p>
+</div>
+</section>
+<section id="textes" class="page-section">
+<h2 class="sec" data-fr="Textes" data-en="Lyrics">Textes</h2>
+<div class="card">
+<p data-fr="Les paroles des 5 titres de FUSION PURE, dans leur langue d'origine, avec leur traduction — à venir." data-en="Lyrics of the 5 FUSION PURE tracks, in their original language, with translation — coming soon.">Les paroles des 5 titres de FUSION PURE, dans leur langue d'origine, avec leur traduction — à venir.</p>
+<p><label for="textes-filtre" data-fr="Rechercher un titre" data-en="Search a title">Rechercher un titre</label><br><input id="textes-filtre" type="search" placeholder="Rechercher / Search" aria-label="Rechercher un titre"></p>
 
-<main>
-  <section id="biographie">
-    <h2 data-fr="Biographie" data-en="Biography">Biographie</h2>
-    <p data-fr="Chikas est une artiste IA. Le personnage est inspiré de la vie d'une amie de Steve." data-en="Chikas is an AI artist. The character is inspired by the life of a friend of Steve.">Chikas est une artiste IA. Le personnage est inspiré de la vie d'une amie de Steve.</p>
-    <p data-fr="Instrumentaux IA par Steve, paroles inspirées par sa colocataire — 50 % des redevances lui sont réservées." data-en="AI instrumentals by Steve, lyrics inspired by his roommate — 50% of royalties are reserved for her.">Instrumentaux IA par Steve, paroles inspirées par sa colocataire — 50 % des redevances lui sont réservées.</p>
-    <p data-fr="Aucune entrevue possible (artiste IA)." data-en="No interviews possible (AI artist).">Aucune entrevue possible (artiste IA).</p>
-  </section>
+<div id="textes-liste">
+<p data-fr="Textes à venir — aucune parole vérifiée pour Chikas pour l'instant." data-en="Lyrics coming soon — no verified lyrics for Chikas yet.">Textes à venir — aucune parole vérifiée pour Chikas pour l'instant.</p>
+</div>
+</div>
+</section>
+<script>
+(function(){var f=document.getElementById('textes-filtre');if(!f)return;var liste=document.getElementById('textes-liste');var compte=document.getElementById('textes-compte');function maj(){var q=(f.value||'').toLowerCase();var cartes=liste.querySelectorAll('.texte-chanson');var n=0;cartes.forEach(function(c){var ok=!q||(c.getAttribute('data-titre')||'').toLowerCase().indexOf(q)!==-1;c.style.display=ok?'':'none';if(ok)n++;});if(compte){compte.textContent=cartes.length?(n+' / '+cartes.length):'';}}f.addEventListener('input',maj);maj();})();
+</script>
+<section id="lecteur" class="page-section">
+<h2 class="sec" data-fr="Lecteur — 45 tours" data-en="Player — 45 RPM">Lecteur — 45 tours</h2>
+<div class="card lecteur-carte">
+<p class="lecteur-compte-ligne"><span id="lecteur-compte">5 titres en écoute gratuite</span></p>
+<p class="lecteur-intro" data-fr="Tout l'EP FUSION PURE de Chikas dans un seul lecteur : écoute gratuite, titre par titre, en lecture aléatoire automatique — chaque titre une seule fois par cycle. Le téléchargement MP3 reste payant (0,50 $ CA) — voir les boutons « Télécharger » de la discographie." data-en="All of Chikas' FUSION PURE EP in a single player: free listening, track by track, in automatic shuffle play — each track once per cycle. MP3 download stays paid ($0.50 CAD) — see the “Download” buttons in the discography.">Tout l'EP FUSION PURE de Chikas dans un seul lecteur : écoute gratuite, titre par titre, en lecture aléatoire automatique — chaque titre une seule fois par cycle. Le téléchargement MP3 reste payant (0,50 $ CA) — voir les boutons « Télécharger » de la discographie.</p>
+<div class="lecteur-haut">
+  <div class="lecteur-platine">
+    <div id="lecteur-vinyle" class="vinyle" role="img" aria-label="Disque vinyle 45 tours — Chikas">
+      <div class="vinyle-etiquette">
+        <span class="vinyle-nom">Chikas</span>
+        <span class="vinyle-format">45 Tours</span>
+        <span class="vinyle-label">R3R Production</span>
+      </div>
+      <div class="vinyle-axe" aria-hidden="true"></div>
+    </div>
+    <div class="vinyle-bras" aria-hidden="true"><span class="vinyle-bras-pivot"></span></div>
+  </div>
+  <div class="lecteur-panneau">
+    <div class="lecteur-en-cours">
+      <img loading="lazy" id="lecteur-pochette" src="assets/fusion-pure-cover.jpg" alt="Pochette du titre en cours" width="76" height="76">
+      <div>
+        <div id="lecteur-titre">Choisis un titre ci-dessous</div>
+        <div id="lecteur-album">—</div>
+      </div>
+    </div>
+    <audio id="lecteur-audio" preload="metadata"></audio>
+    <div class="lecteur-controles">
+      <button id="lecteur-prev" type="button" aria-label="Titre précédent / Previous track"><span aria-hidden="true">◀◀</span></button>
+      <button id="lecteur-play" type="button" aria-label="Lecture / Pause — Play / Pause"><span class="lecteur-icone-lecture" aria-hidden="true">▶</span></button>
+      <button id="lecteur-next" type="button" aria-label="Titre suivant / Next track"><span aria-hidden="true">▶▶</span></button>
+    </div>
+    <p id="lecteur-etat" data-fr="En pause" data-en="Paused">En pause</p>
+    <p id="lecteur-mode" data-fr="Lecture aléatoire automatique" data-en="Automatic shuffle play">Lecture aléatoire automatique</p>
+    <div id="lecteur-progress" role="progressbar" aria-label="Progression / Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+      <div id="lecteur-progress-barre"></div>
+    </div>
+    <div class="lecteur-temps-ligne"><span id="lecteur-temps">0:00 / 0:00</span></div>
+    <div class="lecteur-volume-ligne">
+      <label for="lecteur-volume"><span data-fr="Volume" data-en="Volume">Volume</span></label>
+      <input id="lecteur-volume" type="range" min="0" max="1" step="0.01" value="0.8">
+    </div>
+  </div>
+</div>
+<h3 class="lecteur-liste-titre" data-fr="Tous les titres" data-en="All tracks">Tous les titres</h3>
+<div id="lecteur-liste">
+<div class="lecteur-groupe"><img class="lecteur-groupe-pochette" src="assets/fusion-pure-cover.jpg" alt="FUSION PURE" width="56" height="56" loading="lazy"><h4 class="lecteur-groupe-titre">FUSION PURE</h4></div>
+<div class="lecteur-piste jouable" data-index="0" data-mid="chikas-fusion-pure"><span class="lecteur-piste-icone" aria-hidden="true">▶</span><span class="lecteur-piste-titre">Fusion Pure</span><span class="lecteur-piste-meta">FUSION PURE · 2:29</span></div>
+<div class="lecteur-piste jouable" data-index="1" data-mid="chikas-loin-de-ton-ombre"><span class="lecteur-piste-icone" aria-hidden="true">▶</span><span class="lecteur-piste-titre">Loin de ton Ombre</span><span class="lecteur-piste-meta">FUSION PURE · 2:19</span></div>
+<div class="lecteur-piste jouable" data-index="2" data-mid="chikas-douce-psychose"><span class="lecteur-piste-icone" aria-hidden="true">▶</span><span class="lecteur-piste-titre">Douce Psychose</span><span class="lecteur-piste-meta">FUSION PURE · 2:44</span></div>
+<div class="lecteur-piste jouable" data-index="3" data-mid="chikas-tous-des-cons"><span class="lecteur-piste-icone" aria-hidden="true">▶</span><span class="lecteur-piste-titre">Tous des Cons</span><span class="lecteur-piste-meta">FUSION PURE · 2:38</span></div>
+<div class="lecteur-piste jouable" data-index="4" data-mid="chikas-ce-soir-c-est-nous"><span class="lecteur-piste-icone" aria-hidden="true">▶</span><span class="lecteur-piste-titre">Ce soir c'est Nous</span><span class="lecteur-piste-meta">FUSION PURE · 3:07</span></div>
+</div>
+</div>
+</section>
+<section id="videos" class="page-section">
+<h2 class="sec" data-fr="Vidéos" data-en="Videos">Vidéos</h2>
+<div class="card">
+<p><span class="accent" data-fr="1 vidéo vérifiée pour Chikas :" data-en="1 verified video for Chikas:">1 vidéo vérifiée pour Chikas :</span></p>
+<p><span class="accent" data-fr="YouTube — « Fusion Pure » (chaîne Topic) :" data-en="YouTube — “Fusion Pure” (Topic channel):">YouTube — « Fusion Pure » (chaîne Topic) :</span> <a class="track-link" href="https://www.youtube.com/watch?v=rRGHAoPCdFQ" target="_blank" rel="noopener">Fusion Pure — YouTube</a></p>
+<div class="video-wrap"><iframe src="https://www.youtube.com/embed/rRGHAoPCdFQ" title="Chikas — Fusion Pure" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p style="font-size:.9rem;color:#ccc"><span data-fr="Autres vidéos : à venir — aucune autre vidéo vérifiée pour Chikas à ce jour." data-en="More videos: coming soon — no other verified video for Chikas to date.">Autres vidéos : à venir — aucune autre vidéo vérifiée pour Chikas à ce jour.</span></p>
+<p><a href="https://www.youtube.com/channel/UCVOhSnVm5p9A3RJ3506WRjQ" target="_blank" rel="noopener">YouTube — Chikas (chaîne Topic)</a></p>
+<p data-fr="Chaîne YouTube (Topic) : 3 vues, 5 vidéos — vérifié le 4 décembre 2026." data-en="YouTube channel (Topic): 3 views, 5 videos — verified December 4, 2026.">Chaîne YouTube (Topic) : 3 vues, 5 vidéos — vérifié le 4 décembre 2026.</p>
+</div>
+</section>
+<section id="photos" class="page-section">
+<h2 class="sec" data-fr="Photos" data-en="Photos">Photos</h2>
+<div class="card">
+<p data-fr="Les images vérifiées de Chikas." data-en="Chikas' verified images.">Les images vérifiées de Chikas.</p>
+<div class="grid">
+<figure><img class="cover" src="assets/chikas-spotify.jpg" alt="Chikas — photo de profil Spotify" width="553" height="554" loading="lazy"><figcaption><span data-fr="Photo de profil Spotify de Chikas — vérifiée en direct le 6 déc. 2026." data-en="Chikas' Spotify profile photo — verified live on Dec. 6, 2026.">Photo de profil Spotify de Chikas — vérifiée en direct le 6 déc. 2026.</span></figcaption></figure>
+<figure><img class="cover" src="assets/chikas.jpg" alt="Chikas — portrait complet" width="1280" height="1920" loading="lazy"><figcaption><span data-fr="Portrait complet — même visuel que la photo de profil, version verticale (« Artiste — R3R Production, EP — Fusion Pure »)." data-en="Full portrait — same artwork as the profile photo, vertical version (“Artiste — R3R Production, EP — Fusion Pure”).">Portrait complet — même visuel que la photo de profil, version verticale (« Artiste — R3R Production, EP — Fusion Pure »).</span></figcaption></figure>
+<figure><img class="cover" src="assets/fusion-pure-cover.jpg" alt="Chikas — FUSION PURE (pochette)" width="2048" height="2048" loading="lazy"><figcaption><span data-fr="Pochette de l'EP FUSION PURE (4 déc. 2026)." data-en="FUSION PURE EP cover (Dec. 4, 2026).">Pochette de l'EP FUSION PURE (4 déc. 2026).</span></figcaption></figure>
+</div>
+</div>
+</section>
+<section id="label" class="page-section">
+<h2 class="sec" data-fr="Le label — R3R Production" data-en="The label — R3R Production">Le label — R3R Production</h2>
+<div class="card">
+<p data-fr="Chikas est une artiste du label R3R Production, une division de The Fame Corporation. « 6 artistes. Un seul label. »" data-en="Chikas is an artist on the R3R Production label, a division of The Fame Corporation. “6 artists. One label.”">Chikas est une artiste du label R3R Production, une division de The Fame Corporation. « 6 artistes. Un seul label. »</p>
+<p data-fr="R3R Production, label fondé en août 2017 par Steve Pronovost." data-en="R3R Production, a label founded in August 2017 by Steve Pronovost.">R3R Production, label fondé en août 2017 par Steve Pronovost.</p>
+<p><span class="accent" data-fr="Les 6 artistes du label :" data-en="The label's 6 artists:">Les 6 artistes du label :</span></p>
+<ul>
+<li><a href="https://thefamecorporation.github.io/stevefame">Steve Fame</a></li>
+<li><a href="../famestyle/">Fame Style</a></li>
+<li><strong>Chikas</strong></li>
+<li><a href="../elpadredelacornus/">El-Padré de la Cornus</a></li>
+<li><a href="../kingcognacbear/">King Cognac Bear</a></li>
+<li><a href="../ftn/">F.T.N.</a></li>
+</ul>
+</div>
+<p style="text-align:center;margin-top:28px"><a href="https://thefamecorporation.github.io/r3rproduction" target="_blank" rel="noopener">R3R Production — le portail du label</a></p>
+</section>
+<section id="liens" class="page-section">
+<h2 class="sec" data-fr="Liens" data-en="Links">Liens</h2>
+<div class="card">
+<ul class="links-list">
+<li><strong>Spotify</strong> — <a class="track-link" href="https://open.spotify.com/artist/2oetbE6xJV9tkdKLAf3Dzu" target="_blank" rel="noopener">Chikas</a> · <a class="track-link" href="https://open.spotify.com/album/4mp62mRnZS1k0TRY7uHm1J" target="_blank" rel="noopener">EP FUSION PURE</a> · <a class="track-link" href="https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P" target="_blank" rel="noopener">Single « Fusion Pure »</a></li>
+<li><strong>YouTube</strong> — <a class="track-link" href="https://www.youtube.com/channel/UCVOhSnVm5p9A3RJ3506WRjQ" target="_blank" rel="noopener">Chikas (chaîne Topic)</a> · <a class="track-link" href="https://www.youtube.com/watch?v=rRGHAoPCdFQ" target="_blank" rel="noopener">« Fusion Pure » — vidéo</a></li>
+<li><strong>Instagram R3R</strong> — <a href="https://www.instagram.com/officialr3rproduction" target="_blank" rel="noopener">@officialr3rproduction</a></li>
+<li><a href="https://thefamecorporation.github.io/r3rproduction" target="_blank" rel="noopener">R3R Production</a> — <span data-fr="le label" data-en="the label">le label</span></li>
+<li><a href="https://thefamecorporation.github.io/thefamecorporation" target="_blank" rel="noopener">The Fame Corporation</a> — <span data-fr="la société mère" data-en="the parent company">la société mère</span></li>
+<li><a href="https://thefamecorporation.github.io/famesoftware" target="_blank" rel="noopener">Fame Software</a> — <span data-fr="les 6 applications" data-en="the 6 applications">les 6 applications</span></li>
+</ul>
+<p class="portal-links"><strong data-fr="Nos portails :" data-en="Our portals:">Nos portails :</strong> <a href="https://thefamecorporation.github.io/famesoftware">Fame Software</a> · <a href="https://thefamecorporation.github.io/thefamecorporation">The Fame Corporation</a> · <a href="https://thefamecorporation.github.io/r3rproduction">R3R Production</a> · <a href="https://thefamecorporation.github.io/stevefame">Steve Fame</a> · <a href="../chikas/">Chikas</a> · <a href="../elpadredelacornus/">El-Padré de la Cornus</a> · <a href="../kingcognacbear/">King Cognac Bear</a> · <a href="../ftn/">F.T.N.</a> · <a href="../famestyle/">Fame Style</a></p>
+<p style="font-size:.9rem;color:#ccc"><span data-fr="Deezer et Audiomack : à venir — aucun lien direct vérifié pour Chikas à ce jour." data-en="Deezer and Audiomack: coming soon — no verified direct link for Chikas to date.">Deezer et Audiomack : à venir — aucun lien direct vérifié pour Chikas à ce jour.</span></p>
+</div>
+</section>
+<section class="share page-section" id="partager">
+<p class="kicker" data-fr="Partager cette page" data-en="Share this page">Partager cette page</p>
+<div class="share-buttons">
+<a class="share-btn" id="share-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fr3rproduction.github.io%2Fchikas&amp;text=Chikas%20%E2%80%94%20FUSION%20PURE" target="_blank" rel="noopener">X</a>
+<a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fr3rproduction.github.io%2Fchikas" target="_blank" rel="noopener">Facebook</a>
+<a class="share-btn" id="share-wa" href="https://wa.me/?text=Chikas%20%E2%80%94%20FUSION%20PURE%20https%3A%2F%2Fr3rproduction.github.io%2Fchikas" target="_blank" rel="noopener">WhatsApp</a>
+<a class="share-btn" id="share-tg" href="https://t.me/share/url?url=https%3A%2F%2Fr3rproduction.github.io%2Fchikas&amp;text=Chikas%20%E2%80%94%20FUSION%20PURE" target="_blank" rel="noopener">Telegram</a>
+<a class="share-btn" id="share-mail" href="mailto:?subject=Chikas%20%E2%80%94%20FUSION%20PURE&amp;body=Chikas%20%E2%80%94%20FUSION%20PURE%20https%3A%2F%2Fr3rproduction.github.io%2Fchikas" data-fr="Courriel" data-en="Email">Courriel</a>
+<button class="share-btn copy" id="copy-link" onclick="copyLink()" data-fr="Copier le lien" data-en="Copy link">Copier le lien</button>
+</div>
+</section>
+<section class="page-section" data-nav-section="omega-ai" id="omega-ai">
+<h2 data-fr="OMEGA AI — Pose ta question" data-en="OMEGA AI — Ask a question">OMEGA AI — Pose ta question</h2>
+<p data-fr="OMEGA AI, le cœur de l’écosystème Fame Software, répond ici en direct depuis le serveur Cloudflare." data-en="OMEGA AI, the heart of the Fame Software ecosystem, answers here live from the Cloudflare server.">OMEGA AI, le cœur de l’écosystème Fame Software, répond ici en direct depuis le serveur Cloudflare.</p>
+<form id="fp-ask-form"><label for="fp-ask-q" data-fr="Ta question" data-en="Your question">Ta question</label> <input id="fp-ask-q" type="text" autocomplete="off" required maxlength="500"> <button type="submit" id="fp-ask-btn" data-fr="Demander à OMEGA AI" data-en="Ask OMEGA AI">Demander à OMEGA AI</button></form>
+<div id="fp-ask-out" role="status" aria-live="polite"></div>
+<p data-fr="Si le quota gratuit du serveur est épuisé, OMEGA AI répond « momentanément indisponible » — aucune réponse n’est inventée." data-en="If the server’s free quota is exhausted, OMEGA AI answers “momentarily unavailable” — no answer is ever invented.">Si le quota gratuit du serveur est épuisé, OMEGA AI répond « momentanément indisponible » — aucune réponse n’est inventée.</p>
+</section>
+<section class="page-section" data-nav-section="connecteurs" id="connecteurs">
+<h2 data-fr="Multi-connecteurs — état en direct" data-en="Multi-connectors — live status">Multi-connecteurs — état en direct</h2>
+<p data-fr="Santé du serveur Cloudflare, capacités d’OMEGA AI et disponibilité des 6 applications, lus en direct. Les appels publics basculent automatiquement du serveur principal vers le serveur de secours." data-en="Cloudflare server health, OMEGA AI capabilities and availability of the 6 applications, read live. Public calls automatically fall back from the primary server to the backup server.">Santé du serveur Cloudflare, capacités d’OMEGA AI et disponibilité des 6 applications, lus en direct. Les appels publics basculent automatiquement du serveur principal vers le serveur de secours.</p>
+<div id="fp-mc-grid" role="status">Vérification de l’état…</div>
+<button type="button" id="fp-mc-refresh" data-fr="Vérifier maintenant" data-en="Check now">Vérifier maintenant</button>
 
-  <section id="sorties">
-    <h2 data-fr="Sorties" data-en="Releases">Sorties</h2>
-    <p data-fr="Single FUSION PURE, sorti le 29 novembre 2026." data-en="Single FUSION PURE, released November 29, 2026.">Single FUSION PURE, sorti le 29 novembre 2026.</p>
-    <p data-fr="EP FUSION PURE, 5 titres, sorti le 4 décembre 2026." data-en="EP FUSION PURE, 5 tracks, released December 4, 2026.">EP FUSION PURE, 5 titres, sorti le 4 décembre 2026.</p>
-  </section>
-
-  <section id="discographie">
-    <h2 data-fr="Discographie" data-en="Discography">Discographie</h2>
-    <h3>EP FUSION PURE — 5 titres — 4 décembre 2026</h3>
-    <ol>
-      <li>Fusion Pure (2:29)</li>
-      <li>Loin de ton Ombre (2:19)</li>
-      <li>Douce Psychose (2:44)</li>
-      <li>Tous des Cons (2:38)</li>
-      <li>Ce soir c'est Nous (3:07)</li>
-    </ol>
-    <p>Single : FUSION PURE — 29 novembre 2026</p>
-  </section>
-
-  <section id="videos">
-    <h2 data-fr="Vidéos" data-en="Videos">Vidéos</h2>
-    <p data-fr="Chaîne YouTube (Topic) : 3 vues, 5 vidéos — vérifié le 4 décembre 2026." data-en="YouTube channel (Topic): 3 views, 5 videos — verified December 4, 2026.">Chaîne YouTube (Topic) : 3 vues, 5 vidéos — vérifié le 4 décembre 2026.</p>
-  </section>
-
-  <section id="telechargement">
-    <h2 data-fr="Téléchargement MP3" data-en="MP3 Download">Téléchargement MP3</h2>
-    <ul class="pricing">
-      <li data-fr="Chanson seule : 0,50 $ CA" data-en="Single song: CA$0.50">Chanson seule : 0,50 $ CA</li>
-      <li data-fr="Album 1 titre : 0,50 $" data-en="Album, 1 track: CA$0.50">Album 1 titre : 0,50 $</li>
-      <li data-fr="Album 2 à 5 titres : 1,79 $" data-en="Album, 2–5 tracks: CA$1.79">Album 2 à 5 titres : 1,79 $</li>
-      <li data-fr="Album 6 titres et plus : 4,20 $" data-en="Album, 6+ tracks: CA$4.20">Album 6 titres et plus : 4,20 $</li>
-      <li data-fr="Forfait 5 chansons : 1,79 $" data-en="5-song bundle: CA$1.79">Forfait 5 chansons : 1,79 $</li>
-      <li data-fr="Forfait 25 chansons : 7,90 $" data-en="25-song bundle: CA$7.90">Forfait 25 chansons : 7,90 $</li>
-    </ul>
-    <p class="payment-note" data-fr="Paiement PayPal non branché — Paiement bientôt disponible. Aucun fichier distribué gratuitement sauf code promo valide." data-en="PayPal payment not connected yet — Payment coming soon. No file distributed for free except with a valid promo code.">Paiement PayPal non branché — Paiement bientôt disponible. Aucun fichier distribué gratuitement sauf code promo valide.</p>
-  </section>
-
-  <section id="liens">
-    <h2 data-fr="Liens officiels" data-en="Official Links">Liens officiels</h2>
-    <p data-fr="YouTube : chaîne Topic Chikas." data-en="YouTube: Chikas Topic channel.">YouTube : chaîne Topic Chikas.</p>
-  </section>
-
-  <section id="portails">
-    <h2 data-fr="Nos portails" data-en="Our Portals">Nos portails</h2>
-    <ul>
-      <li><a href="https://thefamecorporation.github.io/famesoftware/">Fame Software</a></li>
-      <li><a href="https://thefamecorporation.github.io/thefamecorporation/">The Fame Corporation</a></li>
-      <li><a href="https://thefamecorporation.github.io/r3rproduction/">R3R Production</a></li>
-      <li><a href="https://thefamecorporation.github.io/stevefame/">Steve Fame</a></li>
-      <li><a href="../famestyle/">Fame Style</a></li>
-      <li><a href="../chikas/">Chikas</a></li>
-      <li><a href="../elpadredelacornus/">El-Padré de la Cornus</a></li>
-      <li><a href="../kingcognacbear/">King Cognac Bear</a></li>
-      <li><a href="../ftn/">F.T.N.</a></li>
-    </ul>
-  </section>
-
-  <aside class="omega-ai">
-    <h2>OMEGA AI</h2>
-    <p data-fr="OMEGA AI, le cœur de l'écosystème Fame Software." data-en="OMEGA AI, the heart of the Fame Software ecosystem.">OMEGA AI, le cœur de l'écosystème Fame Software.</p>
-  </aside>
+<p><a href="https://thefamecorporation.github.io/omega-ai">OMEGA AI</a> · <a href="https://thefamecorporation.github.io/relay">Relay</a> · <a href="https://thefamecorporation.github.io/marketpulse">MarketPulse</a> · <a href="https://thefamecorporation.github.io/business-ultimum">Business Ultimum</a> · <a href="https://thefamecorporation.github.io/bunkers-os-zeta">Bunkers OS Zeta</a> · <a href="https://thefamecorporation.github.io/wb1">WB1</a> · <a href="https://thefamecorporation.github.io/thefamecorporation">The Fame Corporation</a> · <a href="https://thefamecorporation.github.io/r3rproduction">R3R Production</a> · <a href="https://thefamecorporation.github.io/famesoftware">Fame Software</a> · <a href="https://thefamecorporation.github.io/stevefame">Steve Fame</a></p>
+</section>
+<p style="text-align:center"><button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" data-fr="↑ Retour en haut" data-en="↑ Back to top">↑ Retour en haut</button></p>
 </main>
-
 <footer>
-  <p>© 2026 R3R Production / The Fame Corporation</p>
-  <p data-fr="Contenu vérifié déc. 2026" data-en="Content verified Dec. 2026">Contenu vérifié déc. 2026</p>
+<img src="assets/chikas-spotify.jpg" alt="Chikas — photo de profil Spotify" width="553" height="554" loading="lazy">
+<p><strong>Chikas</strong> — <span data-fr="Artiste R3R Production" data-en="R3R Production artist">Artiste R3R Production</span></p>
+<p>© ℗ 2026 R3R Production — The Fame Corporation</p>
+<p class="portal-links"><a href="https://thefamecorporation.github.io/famesoftware">Fame Software</a> · <a href="https://thefamecorporation.github.io/thefamecorporation">The Fame Corporation</a> · <a href="https://thefamecorporation.github.io/r3rproduction">R3R Production</a> · <a href="https://thefamecorporation.github.io/stevefame">Steve Fame</a> · <a href="../chikas/">Chikas</a> · <a href="../elpadredelacornus/">El-Padré de la Cornus</a> · <a href="../kingcognacbear/">King Cognac Bear</a> · <a href="../ftn/">F.T.N.</a> · <a href="../famestyle/">Fame Style</a></p>
+<p style="font-size:.85rem;color:#888">STAGING — site non publié (6 déc. 2026).</p>
 </footer>
+</div>
+<style>
+.fame-login-menu{border:1px solid var(--line,#ccc);border-radius:12px;padding:16px 18px;margin:16px 0;background:var(--panel,#fff);color:var(--ink,#111)}
+.fame-login-menu .fame-login-status{margin:0 0 12px;font-size:.92rem;color:var(--muted,#555)}
+.fame-login-menu-btn{appearance:none;min-height:48px;padding:12px 20px;border-radius:999px;border:1px solid var(--ink,#111);background:var(--ink,#111);color:var(--bg,#fff);font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.fame-login-menu-btn[hidden]{display:none!important}
+#fame-login-logout-btn{background:var(--panel,#fff);color:var(--ink,#111)}
+.assistant-status{border:1px solid var(--line,#ccc);border-radius:12px;padding:12px 16px;margin:16px 0;background:var(--panel,#fff);color:var(--ink,#111);font-size:.92rem}
+.assistant-status p{margin:4px 0}
+.assistant-status .assistant-status-title{font-weight:700;margin:0 0 6px}
+</style>
+<section class="assistant-status" id="assistant-status" aria-label="Sous-assistant Chikas">
+<p class="assistant-status-title">Sous-assistant Chikas</p>
+<p id="chikas-sa-status">Chikas — Sous-assistant Portail : démarrage… (staging)</p>
+<p id="chikas-sa-last-check">Dernière vérification : jamais</p>
+<p id="chikas-sa-counters">Compteurs : —</p>
+<p id="chikas-sa-bank">Banque : —</p>
+</section>
+<div id="fame-webauthn" hidden style="display:none!important" aria-hidden="true"></div>
+<div id="fame-pin" hidden aria-hidden="true"></div>
+<nav class="fame-login-menu" id="fame-login-menu" aria-label="Connexion">
+<p class="fame-login-status" id="fame-login-status">Non connecté.</p>
+<button class="fame-login-menu-btn" id="fame-login-open-btn" type="button">Connexion</button>
+<button class="fame-login-menu-btn" id="fame-login-logout-btn" type="button" hidden>Déconnexion</button>
+</nav>
+<script>
+/* Playlist du lecteur 45 tours — Chikas, 5 titres (mêmes données que
+   assets/lecteur-playlist.json ; le moteur utilise ces données en
+   priorité, le JSON sert de repli). */
+window.LECTEUR_PLAYLIST = {"genere_le":"2026-12-06","total":5,"jouables":5,"non_jouables":0,"titres":[
+{"titre":"Fusion Pure","album":"FUSION PURE","annee":"2026","date_album":"2026-12-04","pochette":"assets/fusion-pure-cover.jpg","mid":"chikas-fusion-pure","mp3_url":"https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3","jouable":true,"ecoute_url":"https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P","ecoute_label":"Spotify","duree":"2:29","duree_s":149.877,"audit":"verifie-2026-12-06"},
+{"titre":"Loin de ton Ombre","album":"FUSION PURE","annee":"2026","date_album":"2026-12-04","pochette":"assets/fusion-pure-cover.jpg","mid":"chikas-loin-de-ton-ombre","mp3_url":"https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/loin-de-ton-ombre.mp3","jouable":true,"ecoute_url":"https://open.spotify.com/track/6gz4UMr7vyQOacJTKkBwdS","ecoute_label":"Spotify","duree":"2:19","duree_s":139.583,"audit":"verifie-2026-12-06"},
+{"titre":"Douce Psychose","album":"FUSION PURE","annee":"2026","date_album":"2026-12-04","pochette":"assets/fusion-pure-cover.jpg","mid":"chikas-douce-psychose","mp3_url":"https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/douce-psychose.mp3","jouable":true,"ecoute_url":"https://open.spotify.com/track/5tHfViSYuksHX76P57WwO3","ecoute_label":"Spotify","duree":"2:44","duree_s":164.011,"audit":"verifie-2026-12-06"},
+{"titre":"Tous des Cons","album":"FUSION PURE","annee":"2026","date_album":"2026-12-04","pochette":"assets/fusion-pure-cover.jpg","mid":"chikas-tous-des-cons","mp3_url":"https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/tous-des-cons.mp3","jouable":true,"ecoute_url":"https://open.spotify.com/track/4ZIci7M7iV54Ooy28zK0nn","ecoute_label":"Spotify","duree":"2:38","duree_s":158.805,"audit":"verifie-2026-12-06"},
+{"titre":"Ce soir c'est Nous","album":"FUSION PURE","annee":"2026","date_album":"2026-12-04","pochette":"assets/fusion-pure-cover.jpg","mid":"chikas-ce-soir-c-est-nous","mp3_url":"https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/ce-soir-c-est-nous.mp3","jouable":true,"ecoute_url":"https://open.spotify.com/track/1gIlvgtFCJIg5S5VejelVr","ecoute_label":"Spotify","duree":"3:07","duree_s":187.583,"audit":"verifie-2026-12-06"}]};
+</script>
+<script>
+var LANG='fr';
+function setLang(l){LANG=l;document.documentElement.lang=(l==='fr')?'fr-CA':'en';
+document.getElementById('btn-fr').classList.toggle('active',l==='fr');
+document.getElementById('btn-en').classList.toggle('active',l==='en');
+document.querySelectorAll('[data-fr]').forEach(function(el){var t=el.getAttribute('data-'+l);if(t!==null){el.textContent=t;}});
+var shareText=l==='fr'?'Chikas — FUSION PURE':'Chikas — FUSION PURE';
+var portalUrl='https://r3rproduction.github.io/chikas';
+document.getElementById('share-x').href='https://twitter.com/intent/tweet?url='+encodeURIComponent(portalUrl)+'&text='+encodeURIComponent(shareText);
+var wa=document.getElementById('share-wa');if(wa)wa.href='https://wa.me/?text='+encodeURIComponent(shareText+' '+portalUrl);
+var tg=document.getElementById('share-tg');if(tg)tg.href='https://t.me/share/url?url='+encodeURIComponent(portalUrl)+'&text='+encodeURIComponent(shareText);
+var ml=document.getElementById('share-mail');if(ml)ml.href='mailto:?subject='+encodeURIComponent(shareText)+'&body='+encodeURIComponent(shareText+' '+portalUrl);}
+function copyLink(){var url='https://r3rproduction.github.io/chikas';var btn=document.getElementById('copy-link');var done=document.documentElement.lang==='en'?'Link copied!':'Lien copié !';function ok(){btn.textContent=done;setTimeout(function(){btn.textContent=document.documentElement.lang==='en'?'Copy link':'Copier le lien';},2000);}function fallback(){var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(ok,fallback);}else{fallback();}}
+function toggleMenu(){var p=document.getElementById('side-panel'),o=document.getElementById('menu-overlay');var open=!p.classList.contains('open');p.classList.toggle('open',open);o.classList.toggle('open',open);}
+function closeMenu(){document.getElementById('side-panel').classList.remove('open');document.getElementById('menu-overlay').classList.remove('open');}
+function showSection(id){var secs=document.querySelectorAll('.page-section');var found=false;secs.forEach(function(el){var on=el.id===id;el.classList.toggle('active',on);if(on)found=true;});if(!found)return;document.querySelectorAll('#side-panel button[data-section]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-section')===id);});closeMenu();window.scrollTo(0,0);if(history.replaceState){try{history.replaceState(null,'','#'+id);}catch(e){}}}
+/* Recherche dans la liste de téléchargement. */
+(function(){var f=document.getElementById('dl-search');if(!f)return;f.addEventListener('input',function(){var q=(f.value||'').toLowerCase();document.querySelectorAll('#dl-list .song-row').forEach(function(r){var t=(r.querySelector('.song-title')||{}).textContent||'';r.style.display=(!q||t.toLowerCase().indexOf(q)!==-1)?'':'none';});});})();
+/* Lecteur par titre : un seul MP3 à la fois (mêmes fichiers que le portail R3R, aucune copie). */
+var currentAudio=null,currentBtn=null;
+document.querySelectorAll('.song-row').forEach(function(row){
+var btn=row.querySelector('.listen-btn'),slot=row.querySelector('.player-slot'),url=row.getAttribute('data-mp3');
+btn.addEventListener('click',function(){
+if(currentAudio&&currentBtn===btn){currentAudio.pause();currentAudio=null;slot.innerHTML='';btn.setAttribute('aria-pressed','false');return;}
+if(currentAudio){currentAudio.pause();currentAudio=null;}
+var la=document.getElementById('lecteur-audio');if(la&&!la.paused){try{la.pause();}catch(e){}}
+document.querySelectorAll('.player-slot').forEach(function(s){s.innerHTML='';});
+document.querySelectorAll('.listen-btn').forEach(function(b){b.setAttribute('aria-pressed','false');});
+var a=document.createElement('audio');a.controls=true;a.preload='none';a.src=url;
+a.addEventListener('ended',function(){slot.innerHTML='';currentAudio=null;btn.setAttribute('aria-pressed','false');});
+slot.appendChild(a);a.play();currentAudio=a;currentBtn=btn;btn.setAttribute('aria-pressed','true');});});
+</script>
+<script>
+/* Code promo MP3 Chikas — validation côté serveur uniquement (POST /api/promo/validate).
+   Aucune valeur de code en clair ici. localStorage 'chikas_promo' ne stocke
+   QUE {"expires_at": "<ISO 8601>"} — jamais le code. Validité : 30 jours à
+   partir de l'activation (première validation réussie). */
+(function(){
+var PROMO_API='https://fame-server.thastevefame.workers.dev/api/promo/validate';
+var PROMO_KEY='chikas_promo';
+var promoExpiresAt=null;
+var promoUnlocked=false;
+function promoFmtDate(iso){if(!iso)return '';try{var d=new Date(iso);if(isNaN(d.getTime()))return iso;return d.toLocaleDateString(LANG==='en'?'en-CA':'fr-CA',{year:'numeric',month:'long',day:'numeric'});}catch(e){return iso;}}
+function promoOkText(){var b=LANG==='en'?'Code accepted \u2014 free unlimited downloads':'Code accepté \u2014 téléchargements gratuits et illimités';var d=promoFmtDate(promoExpiresAt);return d?b+(LANG==='en'?' (valid until '+d+')':' (valide jusqu\'au '+d+')'):b;}
+function promoExpiredText(exp){var d=promoFmtDate(exp||promoExpiresAt);return d?(LANG==='en'?('Code expired on '+d):('Code expiré le '+d)):(LANG==='en'?'Code expired':'Code expiré');}
+function promoNetText(){return LANG==='en'?'Could not verify \u2014 check your connection and try again.':'Vérification impossible \u2014 vérifiez la connexion puis réessayez.';}
+function promoReadStored(){try{var raw=localStorage.getItem(PROMO_KEY);if(!raw)return false;var d=JSON.parse(raw);if(!d||!d.expires_at)return false;var t=Date.parse(d.expires_at);if(isNaN(t)||t<=Date.now())return false;promoExpiresAt=d.expires_at;return true;}catch(e){return false;}}
+function promoClearStored(){try{localStorage.removeItem(PROMO_KEY);}catch(e){}promoExpiresAt=null;}
+promoUnlocked=promoReadStored();if(!promoUnlocked)promoClearStored();
+function promoDlMany(urls){urls.forEach(function(u,i){setTimeout(function(){var a=document.createElement('a');a.href=u;var base=u.split('?')[0].split('/').pop();if(base)a.download=base;document.body.appendChild(a);a.click();a.remove();},400*i);});}
+function promoUrlsFor(btn){
+  var u=btn.getAttribute('data-mp3');
+  if(u) return [u];
+  var row=btn.closest('.song-row');
+  if(row){var u2=row.getAttribute('data-mp3');return u2?[u2]:[];}
+  return Array.prototype.slice.call(document.querySelectorAll('.song-row')).map(function(r){return r.getAttribute('data-mp3');}).filter(function(u3){return !!u3;});
+}
+function msgFor(btn){
+  if(btn.classList.contains('album-dl')) return document.getElementById('dl-msg-ep');
+  var row=btn.closest('.song-row');
+  if(row) return row.querySelector('.dl-msg');
+  var li=btn.closest('li');
+  if(li) return li.querySelector('.single-msg');
+  return null;
+}
+function refreshDlLabels(){
+  document.querySelectorAll('.dl-btn').forEach(function(btn){
+    var isEp=btn.classList.contains('album-dl');
+    if(promoUnlocked){btn.textContent=(LANG==='en')?(isEp?'Download the EP \u2014 free':'Download \u2014 free'):(isEp?'Télécharger l\u2019EP \u2014 gratuit':'Télécharger \u2014 gratuit');return;}
+    var lab=btn.getAttribute('data-'+(LANG==='en'?'en':'fr'));if(lab)btn.textContent=lab;
+  });
+  var m=document.getElementById('promo-msg');
+  if(m&&promoUnlocked)m.textContent=promoOkText();
+}
+document.querySelectorAll('.dl-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var msg=msgFor(btn);
+    if(promoUnlocked){
+      promoDlMany(promoUrlsFor(btn));
+      if(msg){msg.hidden=false;msg.style.display='';msg.textContent=(LANG==='en'?'Download started \u2014 ':'Téléchargement lancé \u2014 ')+btn.getAttribute('data-item');}
+      return;
+    }
+    if(msg){msg.hidden=false;msg.style.display='';msg.textContent=(LANG==='en'?'Payment coming soon \u2014 ':'Paiement bientôt disponible \u2014 ')+btn.getAttribute('data-item');}
+  });
+});
+var promoApply=document.getElementById('promo-apply');
+if(promoApply){promoApply.addEventListener('click',function(){
+  var inp=document.getElementById('promo-code');
+  var v=inp?inp.value.trim():'';
+  var m=document.getElementById('promo-msg');
+  if(!v){if(m)m.textContent=LANG==='en'?'Invalid code':'Code invalide';return;}
+  if(m)m.textContent=LANG==='en'?'Checking\u2026':'Vérification\u2026';
+  promoApply.disabled=true;
+  fetch(PROMO_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:v})}).then(function(r){return r.json().then(function(d){return {status:r.status,data:d||{}};});}).then(function(res){
+    promoApply.disabled=false;
+    var d=res.data;
+    if(res.status===200&&d.valid){
+      promoUnlocked=true;promoExpiresAt=d.expires_at||null;
+      try{localStorage.setItem(PROMO_KEY,JSON.stringify({expires_at:d.expires_at}));}catch(e){}
+      if(inp)inp.value='';
+      if(m)m.textContent=promoOkText();
+      refreshDlLabels();
+    }else if(res.status===200&&d.reason==='expired'){
+      promoUnlocked=false;promoClearStored();
+      refreshDlLabels();
+      if(m)m.textContent=promoExpiredText(d.expires_at);
+    }else if(res.status===429){
+      var s=d.retry_after_seconds||60;
+      if(m)m.textContent=LANG==='en'?('Too many attempts \u2014 try again in '+s+' seconds.'):('Trop de tentatives \u2014 réessayez dans '+s+' secondes.');
+    }else if(res.status===200){
+      if(m)m.textContent=LANG==='en'?'Invalid code':'Code invalide';
+    }else{
+      if(m)m.textContent=promoNetText();
+    }
+  }).catch(function(){
+    promoApply.disabled=false;
+    if(m)m.textContent=promoNetText();
+  });
+});}
+refreshDlLabels();
+if(typeof setLang==='function'){var _chSetLang=setLang;setLang=function(l){_chSetLang(l);refreshDlLabels();};}
+})();
+</script>
+<script src="assets/fame-panels.js" defer></script><script src="assets/fame-core.js"></script><script src="assets/fame-webauthn.js"></script><script>window.FameWebAuthn&&FameWebAuthn.init({app:"chikas",manageCredentials:false});</script><script src="assets/fame-pin.js"></script>
+<script src="assets/fame-login-float.js" defer data-app="chikas"></script>
+<script src="assets/fame-omega-float.js" defer data-app="chikas"></script>
+<script src="assets/fame-device.js" defer data-app="chikas"></script>
+<script src="assets/fame-pin-checkup.js" defer data-app="chikas"></script><script>window.FamePin&&FamePin.init({app:"chikas",portal:true});</script>
+<script src="assets/player-engine.js" defer></script>
+<script src="assets/discographie.js" defer></script>
+<script src="assets/chikas-subassistant.js" defer></script>
+<script src="assets/compteur-ecoutes.js" defer></script>
+<!-- Cloudflare Web Analytics -->
+<!-- End Cloudflare Web Analytics -->
 </body>
 </html>
