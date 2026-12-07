@@ -1,0 +1,83 @@
+{
+ "genere_le": "2026-12-06",
+ "total": 5,
+ "jouables": 5,
+ "non_jouables": 0,
+ "titres": [
+  {
+   "titre": "Fusion Pure",
+   "album": "FUSION PURE",
+   "annee": "2026",
+   "date_album": "2026-12-04",
+   "pochette": "assets/fusion-pure-cover.jpg",
+   "mid": "chikas-fusion-pure",
+   "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3",
+   "jouable": true,
+   "ecoute_url": "https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P",
+   "ecoute_label": "Spotify",
+   "duree": "2:29",
+   "duree_s": 149.877,
+   "audit": "verifie-2026-12-06"
+  },
+  {
+   "titre": "Loin de ton Ombre",
+   "album": "FUSION PURE",
+   "annee": "2026",
+   "date_album": "2026-12-04",
+   "pochette": "assets/fusion-pure-cover.jpg",
+   "mid": "chikas-loin-de-ton-ombre",
+   "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/loin-de-ton-ombre.mp3",
+   "jouable": true,
+   "ecoute_url": "https://open.spotify.com/track/6gz4UMr7vyQOacJTKkBwdS",
+   "ecoute_label": "Spotify",
+   "duree": "2:19",
+   "duree_s": 139.583,
+   "audit": "verifie-2026-12-06"
+  },
+  {
+   "titre": "Douce Psychose",
+   "album": "FUSION PURE",
+   "annee": "2026",
+   "date_album": "2026-12-04",
+   "pochette": "assets/fusion-pure-cover.jpg",
+   "mid": "chikas-douce-psychose",
+   "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/douce-psychose.mp3",
+   "jouable": true,
+   "ecoute_url": "https://open.spotify.com/track/5tHfViSYuksHX76P57WwO3",
+   "ecoute_label": "Spotify",
+   "duree": "2:44",
+   "duree_s": 164.011,
+   "audit": "verifie-2026-12-06"
+  },
+  {
+   "titre": "Tous des Cons",
+   "album": "FUSION PURE",
+   "annee": "2026",
+   "date_album": "2026-12-04",
+   "pochette": "assets/fusion-pure-cover.jpg",
+   "mid": "chikas-tous-des-cons",
+   "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/tous-des-cons.mp3",
+   "jouable": true,
+   "ecoute_url": "https://open.spotify.com/track/4ZIci7M7iV54Ooy28zK0nn",
+   "ecoute_label": "Spotify",
+   "duree": "2:38",
+   "duree_s": 158.805,
+   "audit": "verifie-2026-12-06"
+  },
+  {
+   "titre": "Ce soir c'est Nous",
+   "album": "FUSION PURE",
+   "annee": "2026",
+   "date_album": "2026-12-04",
+   "pochette": "assets/fusion-pure-cover.jpg",
+   "mid": "chikas-ce-soir-c-est-nous",
+   "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/ce-soir-c-est-nous.mp3",
+   "jouable": true,
+   "ecoute_url": "https://open.spotify.com/track/1gIlvgtFCJIg5S5VejelVr",
+   "ecoute_label": "Spotify",
+   "duree": "3:07",
+   "duree_s": 187.583,
+   "audit": "verifie-2026-12-06"
+  }
+ ]
+}
