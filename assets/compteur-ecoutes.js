@@ -2,11 +2,12 @@
    Compteur d'écoutes en direct — portail Chikas (adapté du compteur
    du portail principal, 5 déc. 2026)
    ----------------------------------------------------------------------------
-   Base 0 : aucun total « de tous les temps » connu pour Chikas (le
+   Base 8 (révisée le 8 déc. 2026, analyse OMEGA AI de minuit) : 8 écoutes
+   mesurées — distributeur (« Fusion Pure », fenêtre de 7 jours). Le
    distributeur ne donne que 30 jours : ~0 écoutes, 0 € — Free Music
-   Distribution, données à jour au 1er déc. 2026, vérifiées 5 déc. 2026).
-   Le compteur affiche donc les lectures du portail comptées par le
-   serveur, à partir de 0 — jamais un chiffre inventé.
+   Distribution, données à jour au 1er déc. 2026, vérifiées 5 déc. 2026.
+   Le compteur affiche donc la base 8 + les lectures du portail —
+   jamais un chiffre inventé.
 
    ÉTAT SERVEUR (vérifié 6 déc. 2026) : le serveur fame-server v1.3.39
    ne connaît PAS la route GET /api/listens/total (404 « Route
@@ -35,7 +36,7 @@
   /* --- Constantes -------------------------------------------------------- */
   var URL_SERVEUR = 'https://fame-server.thastevefame.workers.dev';
   var SITE = 'chikas';
-  var BASE_APPROXIMATIVE = 3; /* base en ligne (tous sites), révisée le 8 déc. 2026 : 3 vues YouTube (5 vidéos, 4 déc. 2026). Les 8 écoutes distributeur / 7 jours ne sont pas un total « de tous les temps » (fenêtre de 7 jours) et ne sont pas ajoutées. */
+  var BASE_APPROXIMATIVE = 8; /* base = écoutes mesurées, analyse OMEGA AI minuit 8 déc. 2026 : 8 écoutes distributeur (« Fusion Pure », fenêtre de 7 jours). Les 3 vues YouTube ne sont pas des écoutes et ne s'additionnent plus. */
   var INTERVALLE_TOTAL_MS = 60000; /* GET /api/listens/total toutes les 60 s (G-02) */
   var INTERVALLE_TABLEAU_MS = 900000; /* grand tableau « En chiffres » : relecture du total toutes les 15 min (décision Steve 5 déc. 2026) */
 
@@ -114,7 +115,7 @@
   var derniereCleSignalee = null; /* clé de chargement (mp3_url) du
                                      dernier signalement envoyé : un seul
                                      signalement par chargement de titre */
-  var dernierTotalConnu = BASE_APPROXIMATIVE; /* 3 : base en ligne (vues YouTube) + lectures du portail, jamais inventé */
+  var dernierTotalConnu = BASE_APPROXIMATIVE; /* 8 : base = écoutes mesurées (analyse OMEGA AI, minuit 8 déc. 2026) + lectures du portail, jamais inventé */
   var dernierAujourdhuiConnu = null;     /* null = inconnu, on affiche « — » */
   var derniereMajOk = null;       /* Date du dernier GET réussi (null = aucun) */
   var getEnEchec = false;         /* le dernier GET a échoué */
