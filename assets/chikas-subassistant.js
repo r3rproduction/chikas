@@ -65,7 +65,7 @@
   var MAX_BANK_ENTRIES = 200;
   var PRIMARY = "https://fame-server.thastevefame.workers.dev";
   var BACKUP = "https://fame-server-backup.thastevefame.workers.dev";
-  var LIVE_URL = "https://thefamecorporation.github.io/chikas/";
+  var LIVE_URL = "https://r3rproduction.github.io/chikas";
   var LOAD_TENDU = 0.50;
   var LOAD_SATURE = 0.90;
   var LAT_TENDU_MS = 1500;
@@ -406,9 +406,8 @@
   }
   function isOwnLiveUrl(url) {
     if (typeof url !== "string") return false;
-    if (url.indexOf("thefamecorporation.github.io/chikas") !== -1) return true;
-    if (url.indexOf("chikas.thefamecorporation.github.io") !== -1) return true;
-    if (url.indexOf("github.com/thefamecorporation/chikas") !== -1) return true;
+    if (url.indexOf("r3rproduction.github.io/chikas") !== -1) return true;
+    if (url.indexOf("github.com/r3rproduction/chikas") !== -1) return true;
     return false;
   }
   /* Capacités réelles du portail en staging : vérifications par HEAD/GET
