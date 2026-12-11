@@ -13,8 +13,9 @@
  * v1.2.0 (2026-12-05, demande Steve 13:50-13:51 + 14:04 EST) : boîte
  * flottante UNIFIÉE de connexion (une seule modale, comme la boîte PIN
  * v1.1.0) — connexion / inscription / double PIN / empreinte / bêta /
- * VIP / Passer. Auto-ouverture à l'ouverture de la page si non connecté
- * et non skippé (sessionStorage fame-login-skipped-v1) ; la section
+ * VIP. Correction bêta 2026-12-11 : « Passer » retiré (connexion
+ * obligatoire), PIN/bêta ne sont plus silencieux. Auto-ouverture à
+ * l'ouverture de la page si non connecté ; la section
  * « Connexion » (#fame-connexion, état + bouton) rouvre la boîte.
  * GROS BOUTONS pour chaque option (>= 56 px, >= 17 px, pleine largeur).
  * Pont PIN <-> WebAuthn : écoute de 'fame-webauthn:login' (état +
@@ -172,14 +173,13 @@
       openFloating: "Ouvrir la boîte de vérification",
       floatingVerify: "Vérifier mes PIN",
       loginTitle: "Connexion",
-      loginLede: "Connectez-vous à votre compte Fame Software, créez-en un, ou passez sans vous connecter.",
+      loginLede: "Connectez-vous à votre compte Fame Software ou créez-en un. La connexion est obligatoire.",
       loginMenuLogin: "Se connecter",
       loginMenuSignup: "Créer un compte",
       loginMenuFingerprint: "Se connecter par empreinte",
       loginMenuVerifyPin: "Vérifier mes PIN",
       loginMenuBeta: "Devenir bêta-testeur",
       loginMenuVip: "Entrer VIP",
-      loginMenuSkip: "Passer",
       loginClose: "Fermer",
       loginBack: "Retour",
       loginSubmit: "Se connecter",
@@ -192,6 +192,9 @@
       loginFingerprintUnavailable: "L'empreinte n'est pas disponible sur ce site pour le moment : connectez-vous avec votre courriel et votre mot de passe.",
       loginVipSoon: "VIP bientôt disponible — aucun compte VIP n'existe encore côté serveur. Les comptes VIP sont créés par Steve (administrateur) ; revenez quand l'accès VIP sera ouvert.",
       loginBetaNote: "L'inscription bêta se fait sur le portail Fame Software.",
+      loginBetaOpened: "L'inscription bêta se fait sur le portail Fame Software : un nouvel onglet vient de s'ouvrir.",
+      loginPinNeedLogin: "Connectez-vous d'abord avec votre courriel et votre mot de passe, puis vérifiez vos deux PIN.",
+      loginPinNeedSet: "Vous n'avez pas encore de PIN : définissez vos deux PIN ci-dessous.",
       loginSectionTitle: "Connexion",
       loginSectionLoggedOut: "Vous n'êtes pas connecté.",
       loginSectionOpen: "Ouvrir la boîte de connexion",
@@ -199,8 +202,7 @@
       loginSetPinsTitle: "Définir mes deux PIN",
       loginSetPinsLede: "Choisissez deux PIN différents de 4 chiffres : ils protègent vos actions sensibles.",
       loginSetPinsSubmit: "Définir mes deux PIN",
-      loginLater: "Plus tard",
-      loginSkipNote: "Vous pouvez passer sans vous connecter : la boîte ne s'ouvrira plus pendant cette visite. La section « Connexion » ci-dessous permet de la rouvrir à tout moment."
+      loginLater: "Plus tard"
     },
     en: {
       checking: "Checking whether two-factor PIN verification is available…",
@@ -246,14 +248,13 @@
       openFloating: "Open the verification box",
       floatingVerify: "Verify my PINs",
       loginTitle: "Sign in",
-      loginLede: "Sign in to your Fame Software account, create one, or continue without signing in.",
+      loginLede: "Sign in to your Fame Software account or create one. Sign-in is required.",
       loginMenuLogin: "Sign in",
       loginMenuSignup: "Create an account",
       loginMenuFingerprint: "Sign in with fingerprint",
       loginMenuVerifyPin: "Verify my PINs",
       loginMenuBeta: "Become a beta tester",
       loginMenuVip: "Enter VIP",
-      loginMenuSkip: "Skip",
       loginClose: "Close",
       loginBack: "Back",
       loginSubmit: "Sign in",
@@ -266,6 +267,9 @@
       loginFingerprintUnavailable: "Fingerprint is not available on this site yet: please sign in with your email and password.",
       loginVipSoon: "VIP coming soon — no VIP account exists on the server yet. VIP accounts are created by Steve (administrator); come back when VIP access opens.",
       loginBetaNote: "Beta sign-up happens on the Fame Software portal.",
+      loginBetaOpened: "Beta sign-up happens on the Fame Software portal: a new tab has just opened.",
+      loginPinNeedLogin: "Sign in first with your email and password, then verify your two PINs.",
+      loginPinNeedSet: "You do not have PINs yet: set your two PINs below.",
       loginSectionTitle: "Sign in",
       loginSectionLoggedOut: "You are not signed in.",
       loginSectionOpen: "Open the sign-in box",
@@ -273,8 +277,7 @@
       loginSetPinsTitle: "Set my two PINs",
       loginSetPinsLede: "Choose two different 4-digit PINs: they protect your sensitive actions.",
       loginSetPinsSubmit: "Set my two PINs",
-      loginLater: "Later",
-      loginSkipNote: "You can skip without signing in: the box will not open again during this visit. The “Sign in” section below reopens it at any time."
+      loginLater: "Later"
     }
   };
   function lang() {
@@ -1109,22 +1112,13 @@
      Voir l'en-tête v1.2.0. Règles : mots de passe / PIN jamais stockés,
      jamais affichés en clair, effacés après envoi ; jetons de session
      (15 min) en sessionStorage seulement, comme le reste du fichier. */
-  var LOGIN_SKIP_KEY = "fame-login-skipped-v1";
   var BETA_URL = "https://thefamecorporation.github.io/famesoftware#beta-relay";
   var loginEls = null;
   var loginOpen = false;
   var loginView = "menu";
   var loginAutoOpened = false;
   var loginBridgeWired = false;
-  var loginSkippedMem = false;
 
-  function loginSkipped() {
-    try { return sessionStorage.getItem(LOGIN_SKIP_KEY) === "1"; } catch (e) { return loginSkippedMem; }
-  }
-  function setLoginSkipped() {
-    loginSkippedMem = true;
-    try { sessionStorage.setItem(LOGIN_SKIP_KEY, "1"); } catch (e) { /* stockage indisponible */ }
-  }
   function waLoggedIn() {
     try { return !!(global.FameWebAuthn && typeof global.FameWebAuthn.isLoggedIn === "function" && global.FameWebAuthn.isLoggedIn()); } catch (e) { return false; }
   }
@@ -1188,9 +1182,9 @@
     });
     if (name === "menu") {
       var waBtn = document.getElementById("fame-login-btn-wa");
-      if (waBtn) waBtn.hidden = !webauthnReady();
+      if (waBtn) waBtn.hidden = false;
       var pinBtn = document.getElementById("fame-login-btn-pin");
-      if (pinBtn) pinBtn.hidden = !(isLoggedIn() && pinSet);
+      if (pinBtn) pinBtn.hidden = false;
     }
     if (name === "login") {
       var em = document.getElementById("fame-login-email");
@@ -1212,13 +1206,11 @@
     setText("fame-login-btn-pin", "loginMenuVerifyPin");
     setText("fame-login-btn-beta", "loginMenuBeta");
     setText("fame-login-btn-vip", "loginMenuVip");
-    setText("fame-login-btn-skip", "loginMenuSkip");
     setText("fame-login-submit", "loginSubmit");
     setText("fame-login-signup-submit", "loginSignupSubmit");
     setText("fame-login-setpins-submit", "loginSetPinsSubmit");
     setText("fame-login-close-btn", "loginClose");
     setText("fame-login-vip-text", "loginVipSoon");
-    setText("fame-login-skip-note", "loginSkipNote");
     var backs = loginEls.dialog ? loginEls.dialog.querySelectorAll("[data-fame-login-back]") : [];
     for (var i = 0; i < backs.length; i++) backs[i].textContent = t("loginBack");
     var labels = loginEls.dialog ? loginEls.dialog.querySelectorAll(".fame-login-label") : [];
@@ -1243,8 +1235,6 @@
       '<button class="fame-login-bigbtn" type="button" id="fame-login-btn-pin">' + t("loginMenuVerifyPin") + "</button>" +
       '<button class="fame-login-bigbtn" type="button" id="fame-login-btn-beta">' + t("loginMenuBeta") + "</button>" +
       '<button class="fame-login-bigbtn" type="button" id="fame-login-btn-vip">' + t("loginMenuVip") + "</button>" +
-      '<button class="fame-login-bigbtn" type="button" id="fame-login-btn-skip">' + t("loginMenuSkip") + "</button>" +
-      '<p class="fame-login-note" id="fame-login-skip-note">' + t("loginSkipNote") + "</p>" +
       "</div>" +
       '<div id="fame-login-view-login" hidden>' +
       '<label class="fame-login-label" for="fame-login-email">' + t("loginEmail") + "</label>" +
@@ -1294,15 +1284,14 @@
     on("fame-login-btn-login", function () { setLoginStatus(""); showLoginView("login"); });
     on("fame-login-btn-signup", function () { setLoginStatus(""); showLoginView("signup"); });
     on("fame-login-btn-wa", loginWithFingerprint);
-    on("fame-login-btn-pin", function () { closeLoginBox(false); openModal(false); });
+    on("fame-login-btn-pin", openPinFromLogin);
     on("fame-login-btn-beta", openBeta);
     on("fame-login-btn-vip", function () { setLoginStatus(""); showLoginView("vip"); });
-    on("fame-login-btn-skip", function () { closeLoginBox(true); });
     on("fame-login-submit", doLoginModal);
     on("fame-login-signup-submit", doSignupModal);
     on("fame-login-setpins-submit", doSetPinsModal);
     on("fame-login-later-btn", function () { showLoginView("menu"); });
-    on("fame-login-close-btn", function () { closeLoginBox(true); });
+    on("fame-login-close-btn", function () { closeLoginBox(false); });
     var backs = loginEls.dialog ? loginEls.dialog.querySelectorAll("[data-fame-login-back]") : [];
     for (var i = 0; i < backs.length; i++) {
       backs[i].addEventListener("click", function () { setLoginStatus(""); showLoginView("menu"); });
@@ -1311,8 +1300,8 @@
     if (pw) pw.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); doLoginModal(); } });
     var pwNew = document.getElementById("fame-login-password-new");
     if (pwNew) pwNew.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); doSignupModal(); } });
-    overlay.addEventListener("click", function (ev) { if (ev.target === overlay) closeLoginBox(true); });
-    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && loginOpen) closeLoginBox(true); });
+    overlay.addEventListener("click", function (ev) { if (ev.target === overlay) closeLoginBox(false); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && loginOpen) closeLoginBox(false); });
   }
 
   function openLoginBox() {
@@ -1341,7 +1330,6 @@
     ["lm-new1", "lm-new1c", "lm-new2", "lm-new2c"].forEach(clearGroup);
     setLoginStatus("");
     loginEls.overlay.hidden = true;
-    if (cancel) setLoginSkipped();
     refreshLoginSection();
   }
 
@@ -1349,7 +1337,7 @@
     setTimeout(function () {
       if (loginAutoOpened) return;
       loginAutoOpened = true;
-      if (!isLoggedIn() && !waLoggedIn() && !loginSkipped() && !modalOpen) openLoginBox();
+      if (!isLoggedIn() && !waLoggedIn() && !modalOpen) openLoginBox();
     }, 900);
   }
 
@@ -1364,11 +1352,35 @@
     } catch (err) { setLoginStatus(errMessage(err, "empreinte"), true); }
   }
 
-  function openBeta() {
+  function openPinFromLogin() {
+    if (!isLoggedIn()) {
+      showLoginView("login");
+      setLoginStatus(t("loginPinNeedLogin"), true);
+      return;
+    }
+    if (!pinSet) {
+      showLoginView("pins");
+      setLoginStatus(t("loginPinNeedSet"), true);
+      return;
+    }
     closeLoginBox(false);
+    if (!openModal(false)) {
+      openLoginBox();
+      setLoginStatus(t("loginPinNeedLogin"), true);
+    }
+  }
+
+  function openBeta() {
     var target = document.getElementById("beta-relay");
-    if (target && target.scrollIntoView) { target.scrollIntoView({ block: "start" }); return; }
-    try { window.open(BETA_URL, "_blank", "noopener"); } catch (e) { window.location.href = BETA_URL; }
+    if (target && target.scrollIntoView) {
+      closeLoginBox(false);
+      target.scrollIntoView({ block: "start" });
+      return;
+    }
+    var opened = null;
+    try { opened = window.open(BETA_URL, "_blank", "noopener"); } catch (e) { opened = null; }
+    if (opened) setLoginStatus(t("loginBetaOpened"));
+    else setLoginStatus(t("loginBetaNote") + " " + BETA_URL, true);
   }
 
   function doLoginModal() {
