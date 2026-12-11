@@ -611,11 +611,13 @@ nav.sommaire a,.section-nav a,.main-nav ul a{transition:none}
 <h2 data-fr="Sections" data-en="Sections">Sections</h2>
 <button data-section="accueil" class="active" onclick="showSection('accueil')" data-fr="Accueil" data-en="Home">Accueil</button>
 <button data-section="biographie" onclick="showSection('biographie')" data-fr="Biographie" data-en="Biography">Biographie</button>
+<button data-section="booking" onclick="showSection('booking')" data-fr="Booking" data-en="Booking">Booking</button>
 <button data-section="musique" onclick="showSection('musique')" data-fr="Musique" data-en="Music">Musique</button>
 <button data-section="chiffres" onclick="showSection('chiffres')" data-fr="En chiffres" data-en="In numbers">En chiffres</button>
 <button data-section="top5" onclick="showSection('top5')" data-fr="Top 5" data-en="Top 5">Top 5</button>
 <button data-section="realisations" onclick="showSection('realisations')" data-fr="Réalisations" data-en="Achievements">Réalisations</button>
 <button data-section="discographie" onclick="showSection('discographie')" data-fr="Discographie" data-en="Discography">Discographie</button>
+<button data-section="textes" onclick="showSection('textes')" data-fr="Textes" data-en="Lyrics">Textes</button>
 <button data-section="lecteur" onclick="showSection('lecteur')" data-fr="Lecteur" data-en="Player">Lecteur</button>
 <button data-section="videos" onclick="showSection('videos')" data-fr="Vidéos" data-en="Videos">Vidéos</button>
 <button data-section="photos" onclick="showSection('photos')" data-fr="Photos" data-en="Photos">Photos</button>
@@ -821,13 +823,14 @@ nav.sommaire a,.section-nav a,.main-nav ul a{transition:none}
 <h3>FUSION PURE</h3>
 <p><span data-fr="EP — 4 déc. 2026 — 5 titres, 13 min 19 s — © ℗ 2026 R3R Production" data-en="EP — Dec. 4, 2026 — 5 tracks, 13 min 19 s — © ℗ 2026 R3R Production">EP — 4 déc. 2026 — 5 titres, 13 min 19 s — © ℗ 2026 R3R Production</span></p>
 <ol class="tracks">
-<li><button type="button" class="track-title" data-mid="chikas-fusion-pure" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3">Fusion Pure</button><span class="track-dur">2:29</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Fusion Pure">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
-<li><button type="button" class="track-title" data-mid="chikas-loin-de-ton-ombre" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/loin-de-ton-ombre.mp3">Loin de ton Ombre</button><span class="track-dur">2:19</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/loin-de-ton-ombre.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Loin de ton Ombre">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
-<li><button type="button" class="track-title" data-mid="chikas-douce-psychose" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/douce-psychose.mp3">Douce Psychose</button><span class="track-dur">2:44</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/douce-psychose.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Douce Psychose">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
-<li><button type="button" class="track-title" data-mid="chikas-tous-des-cons" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/tous-des-cons.mp3">Tous des Cons</button><span class="track-dur">2:38</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/tous-des-cons.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Tous des Cons">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
-<li><button type="button" class="track-title" data-mid="chikas-ce-soir-c-est-nous" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/ce-soir-c-est-nous.mp3">Ce soir c'est Nous</button><span class="track-dur">3:07</span><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/ce-soir-c-est-nous.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Ce soir c'est Nous">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+<li><button type="button" class="track-title" data-mid="chikas-fusion-pure" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3">Fusion Pure</button><span class="track-dur">2:29</span><button type="button" class="listen-btn track-listen" data-mid="chikas-fusion-pure" data-fr="▶ Écouter" data-en="▶ Listen">▶ Écouter</button><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Fusion Pure">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+<li><button type="button" class="track-title" data-mid="chikas-loin-de-ton-ombre" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/loin-de-ton-ombre.mp3">Loin de ton Ombre</button><span class="track-dur">2:19</span><button type="button" class="listen-btn track-listen" data-mid="chikas-loin-de-ton-ombre" data-fr="▶ Écouter" data-en="▶ Listen">▶ Écouter</button><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/loin-de-ton-ombre.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Loin de ton Ombre">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+<li><button type="button" class="track-title" data-mid="chikas-douce-psychose" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/douce-psychose.mp3">Douce Psychose</button><span class="track-dur">2:44</span><button type="button" class="listen-btn track-listen" data-mid="chikas-douce-psychose" data-fr="▶ Écouter" data-en="▶ Listen">▶ Écouter</button><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/douce-psychose.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Douce Psychose">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+<li><button type="button" class="track-title" data-mid="chikas-tous-des-cons" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/tous-des-cons.mp3">Tous des Cons</button><span class="track-dur">2:38</span><button type="button" class="listen-btn track-listen" data-mid="chikas-tous-des-cons" data-fr="▶ Écouter" data-en="▶ Listen">▶ Écouter</button><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/tous-des-cons.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Tous des Cons">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
+<li><button type="button" class="track-title" data-mid="chikas-ce-soir-c-est-nous" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/ce-soir-c-est-nous.mp3">Ce soir c'est Nous</button><span class="track-dur">3:07</span><button type="button" class="listen-btn track-listen" data-mid="chikas-ce-soir-c-est-nous" data-fr="▶ Écouter" data-en="▶ Listen">▶ Écouter</button><button type="button" class="dl-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/ce-soir-c-est-nous.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50" data-item="Ce soir c'est Nous">Télécharger MP3 — 0,50 $ CA</button><span class="single-msg" style="display:none"></span></li>
 </ol>
-<div class="album-dl-wrap"><button type="button" class="album-dl dl-btn" data-fr="Télécharger l'EP complet — 1,79 $ CA" data-en="Download the full EP — CA $1.79" data-item="EP FUSION PURE (5 titres)">Télécharger l'EP complet — 1,79 $ CA</button><p id="dl-msg-ep" class="dl-msg" role="status" hidden></p></div>
+<div class="album-dl-wrap"><p><a class="btn ghost" id="ep-ecouter" href="#lecteur" onclick="showSection('lecteur')" data-fr="▶ Écouter l'EP dans le lecteur 45 tours" data-en="▶ Listen to the EP in the 45 RPM player">▶ Écouter l'EP dans le lecteur 45 tours</a></p>
+<button type="button" class="album-dl dl-btn" data-fr="Télécharger l'EP complet — 1,79 $ CA" data-en="Download the full EP — CA $1.79" data-item="EP FUSION PURE (5 titres)">Télécharger l'EP complet — 1,79 $ CA</button><p id="dl-msg-ep" class="dl-msg" role="status" hidden></p></div>
 </article>
 </div>
 <div class="card" id="tarifs-mp3">
@@ -1225,5 +1228,16 @@ if(typeof setLang==='function'){var _chSetLang=setLang;setLang=function(l){_chSe
   <span class="bunker-badge-line">PROTOCOLE BUNKER v4 | ENCRYPTION: AES-512-QUANTUM</span>
   <span class="bunker-badge-sub">Moteur: ML-KEM-1024 + ML-DSA-87 + AES-256-GCM + PBKDF2</span>
 </a>
+<script>
+/* Écouter avant Télécharger : le bouton Écouter explicite déclenche le
+   même lecteur que le titre de la chanson (aucun nouveau fichier). */
+document.addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('.track-listen'):null;if(!b)return;
+  var li=b.closest('li')||document;
+  var t=li.querySelector('.track-title[data-mid="'+b.getAttribute('data-mid')+'"]')
+       ||document.querySelector('.track-title[data-mid="'+b.getAttribute('data-mid')+'"]');
+  if(t)t.click();
+});
+</script>
 </body>
 </html>
