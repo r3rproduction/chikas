@@ -1,0 +1,15 @@
+{
+  "site": "chikas",
+  "protocol": "Bunker v3.7",
+  "code": " P#P5i\\}wf@-:h~3~um[6j\\$<<[5jh8;kFKXHux3<;F5G>_YtF1@\"cxc0M^ss{TQ",
+  "codeLength": 64,
+  "codeRole": "Graine pré-inscrite au complet (sel public, séparation de domaine PBKDF2)",
+  "cycle": {
+    "seed": "code pré-inscrit, fixe par site (ce fichier)",
+    "dayCode": "HMAC-SHA-256(graine, \"AAAA-MM-JJ\" America/Toronto) — renouvelé chaque jour",
+    "activeCode": "HMAC-SHA-256(code du jour, horodatage en microsecondes) — évolue chaque microseconde",
+    "toleranceSeconds": 1
+  },
+  "engine": "ML-KEM-1024 (FIPS 203) + AES-256-GCM + PBKDF2-HMAC-SHA-256 (600000 itérations)",
+  "note": "Le code est un sel public par conception. Ne jamais le mettre dans le chat ni dans un document du créateur."
+}
