@@ -636,11 +636,12 @@ input,select,textarea{max-width:100%}
 <script id="fame-stabilite-cellulaire-script">
 (function(){var meta=document.querySelector('meta[name="viewport"]');if(!meta)return;var original=meta.getAttribute('content')||'width=device-width, initial-scale=1';var timer=null;var pending=null;function reset(){var vv=window.visualViewport;if(vv&&Math.abs(vv.scale-1)<0.01)return;meta.setAttribute('content',original+', maximum-scale=1');clearTimeout(timer);timer=setTimeout(function(){meta.setAttribute('content',original);},350);}function schedule(){clearTimeout(pending);pending=setTimeout(reset,2000);}function cancel(){clearTimeout(pending);}function onEnd(e){if(!e.touches||e.touches.length===0)schedule();}document.addEventListener('touchstart',cancel,{passive:true});document.addEventListener('gesturestart',cancel,{passive:true});document.addEventListener('touchend',onEnd,{passive:true});document.addEventListener('touchcancel',onEnd,{passive:true});document.addEventListener('gestureend',schedule,{passive:true});})();
 </script>
+<link rel="preconnect" href="https://fame-server.thastevefame.workers.dev" crossorigin>
 </head>
 <body>
 <a href="#contenu" class="skip-link" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
 <noscript><p style="text-align:center;padding:12px;background:#880E4F;color:#fff;font-weight:bold;margin:0"><span data-fr="JavaScript est désactivé : le lecteur, les téléchargements MP3 et le changement de langue nécessitent JavaScript." data-en="JavaScript is disabled: the player, MP3 downloads and language switching require JavaScript.">JavaScript est désactivé : le lecteur, les téléchargements MP3 et le changement de langue nécessitent JavaScript.</span></p></noscript>
-<div id="top-banner"><img src="assets/header.jpg" alt="Chikas — EP FUSION PURE" width="2352" height="1008"></div>
+<div id="top-banner"><img src="assets/header.jpg" alt="Chikas — EP FUSION PURE" width="2352" height="1008" loading="lazy" decoding="async"></div>
 <button id="menu-btn" aria-label="Menu" onclick="toggleMenu()"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <div id="menu-overlay" onclick="closeMenu()"></div>
 <aside id="side-panel" aria-label="Sections">
@@ -678,7 +679,7 @@ input,select,textarea{max-width:100%}
 <div class="lang"><button id="btn-fr" class="active" onclick="setLang('fr')">FR</button><button id="btn-en" onclick="setLang('en')">EN</button></div>
 <header>
 <a class="backlink" href="https://thefamecorporation.github.io/r3rproduction">← R3R Production</a>
-<img class="photo" src="assets/chikas-photo.jpg" alt="Chikas — illustration officielle" width="1584" height="1616">
+<img class="photo" src="assets/chikas-photo.jpg" alt="Chikas — illustration officielle" width="1584" height="1616" loading="lazy" decoding="async">
 <h1>CHIKAS</h1>
 <p class="tagline" data-fr="Artiste R3R Production — EP FUSION PURE" data-en="R3R Production artist — FUSION PURE EP">Artiste R3R Production — EP FUSION PURE</p>
 </header>
