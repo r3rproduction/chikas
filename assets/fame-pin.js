@@ -13,9 +13,11 @@
  * v1.2.0 (2026-12-05, demande Steve 13:50-13:51 + 14:04 EST) : boîte
  * flottante UNIFIÉE de connexion (une seule modale, comme la boîte PIN
  * v1.1.0) — connexion / inscription / double PIN / empreinte / bêta /
- * VIP. Correction bêta 2026-12-11 : « Passer » retiré (connexion
- * obligatoire), PIN/bêta ne sont plus silencieux. Auto-ouverture à
- * l'ouverture de la page si non connecté ; la section
+ * VIP / Passer. Correction bêta 2026-12-11 : PIN/bêta ne sont plus
+ * silencieux. Lot C 2026-12-12 : « Passer » restauré sur les portails
+ * (règle Steve : Passer visible sur les portails, connexion obligatoire
+ * seulement sur les 7 applis ; fame-device.js attend la clé
+ * fame-login-skipped-v1). Auto-ouverture si non connecté et non skippé.
  * « Connexion » (#fame-connexion, état + bouton) rouvre la boîte.
  * GROS BOUTONS pour chaque option (>= 56 px, >= 17 px, pleine largeur).
  * Pont PIN <-> WebAuthn : écoute de 'fame-webauthn:login' (état +
@@ -173,13 +175,14 @@
       openFloating: "Ouvrir la boîte de vérification",
       floatingVerify: "Vérifier mes PIN",
       loginTitle: "Connexion",
-      loginLede: "Connectez-vous à votre compte Fame Software ou créez-en un. La connexion est obligatoire.",
+      loginLede: "Connectez-vous à votre compte Fame Software, créez-en un, ou passez sans vous connecter.",
       loginMenuLogin: "Se connecter",
       loginMenuSignup: "Créer un compte",
       loginMenuFingerprint: "Se connecter par empreinte",
       loginMenuVerifyPin: "Vérifier mes PIN",
       loginMenuBeta: "Devenir bêta-testeur",
       loginMenuVip: "Entrer VIP",
+      loginMenuSkip: "Passer",
       loginClose: "Fermer",
       loginBack: "Retour",
       loginSubmit: "Se connecter",
@@ -202,7 +205,8 @@
       loginSetPinsTitle: "Définir mes deux PIN",
       loginSetPinsLede: "Choisissez deux PIN différents de 4 chiffres : ils protègent vos actions sensibles.",
       loginSetPinsSubmit: "Définir mes deux PIN",
-      loginLater: "Plus tard"
+      loginLater: "Plus tard",
+      loginSkipNote: "Vous pouvez passer sans vous connecter : la boîte ne s'ouvrira plus pendant cette visite. Le menu « Connexion » permet de la rouvrir à tout moment."
     },
     en: {
       checking: "Checking whether two-factor PIN verification is available…",
@@ -248,13 +252,14 @@
       openFloating: "Open the verification box",
       floatingVerify: "Verify my PINs",
       loginTitle: "Sign in",
-      loginLede: "Sign in to your Fame Software account or create one. Sign-in is required.",
+      loginLede: "Sign in to your Fame Software account, create one, or continue without signing in.",
       loginMenuLogin: "Sign in",
       loginMenuSignup: "Create an account",
       loginMenuFingerprint: "Sign in with fingerprint",
       loginMenuVerifyPin: "Verify my PINs",
       loginMenuBeta: "Become a beta tester",
       loginMenuVip: "Enter VIP",
+      loginMenuSkip: "Skip",
       loginClose: "Close",
       loginBack: "Back",
       loginSubmit: "Sign in",
@@ -277,7 +282,8 @@
       loginSetPinsTitle: "Set my two PINs",
       loginSetPinsLede: "Choose two different 4-digit PINs: they protect your sensitive actions.",
       loginSetPinsSubmit: "Set my two PINs",
-      loginLater: "Later"
+      loginLater: "Later",
+      loginSkipNote: "You can skip without signing in: the box will not open again during this visit. The \u201cSign in\u201d menu reopens it at any time."
     }
   };
   function lang() {
@@ -1007,7 +1013,7 @@
         ".fame-pin-modal .fame-pin-status{margin:10px 0 0}" +
         ".fame-pin-modal .fame-pin-status.error{color:#C2185B}" +
         ".fame-pin-modal-actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}" +
-        "#fame-pin-modal-open{position:fixed;right:16px;bottom:16px;z-index:9980;padding:12px 18px;border-radius:999px;border:1px solid #111;background:#111;color:#fff;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.3)}" +
+        "#fame-pin-modal-open{position:fixed;right:16px;bottom:16px;z-index:9980;padding:12px 20px;min-height:48px;font-size:1rem;border-radius:999px;border:1px solid #111;background:#111;color:#fff;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.3)}" +
         "#fame-pin-modal-open[hidden]{display:none!important}";
       document.head.appendChild(style);
     }
@@ -1113,11 +1119,21 @@
      jamais affichés en clair, effacés après envoi ; jetons de session
      (15 min) en sessionStorage seulement, comme le reste du fichier. */
   var BETA_URL = "https://thefamecorporation.github.io/famesoftware#beta-relay";
+  var LOGIN_SKIP_KEY = "fame-login-skipped-v1";
   var loginEls = null;
   var loginOpen = false;
   var loginView = "menu";
   var loginAutoOpened = false;
   var loginBridgeWired = false;
+  var loginSkippedMem = false;
+
+  function loginSkipped() {
+    try { return sessionStorage.getItem(LOGIN_SKIP_KEY) === "1"; } catch (e) { return loginSkippedMem; }
+  }
+  function setLoginSkipped() {
+    loginSkippedMem = true;
+    try { sessionStorage.setItem(LOGIN_SKIP_KEY, "1"); } catch (e) { /* stockage indisponible */ }
+  }
 
   function waLoggedIn() {
     try { return !!(global.FameWebAuthn && typeof global.FameWebAuthn.isLoggedIn === "function" && global.FameWebAuthn.isLoggedIn()); } catch (e) { return false; }
@@ -1206,6 +1222,8 @@
     setText("fame-login-btn-pin", "loginMenuVerifyPin");
     setText("fame-login-btn-beta", "loginMenuBeta");
     setText("fame-login-btn-vip", "loginMenuVip");
+    setText("fame-login-btn-skip", "loginMenuSkip");
+    setText("fame-login-skip-note", "loginSkipNote");
     setText("fame-login-submit", "loginSubmit");
     setText("fame-login-signup-submit", "loginSignupSubmit");
     setText("fame-login-setpins-submit", "loginSetPinsSubmit");
@@ -1235,6 +1253,8 @@
       '<button class="fame-login-bigbtn" type="button" id="fame-login-btn-pin">' + t("loginMenuVerifyPin") + "</button>" +
       '<button class="fame-login-bigbtn" type="button" id="fame-login-btn-beta">' + t("loginMenuBeta") + "</button>" +
       '<button class="fame-login-bigbtn" type="button" id="fame-login-btn-vip">' + t("loginMenuVip") + "</button>" +
+      '<button class="fame-login-bigbtn" type="button" id="fame-login-btn-skip">' + t("loginMenuSkip") + "</button>" +
+      '<p class="fame-login-note" id="fame-login-skip-note">' + t("loginSkipNote") + "</p>" +
       "</div>" +
       '<div id="fame-login-view-login" hidden>' +
       '<label class="fame-login-label" for="fame-login-email">' + t("loginEmail") + "</label>" +
@@ -1287,11 +1307,12 @@
     on("fame-login-btn-pin", openPinFromLogin);
     on("fame-login-btn-beta", openBeta);
     on("fame-login-btn-vip", function () { setLoginStatus(""); showLoginView("vip"); });
+    on("fame-login-btn-skip", function () { closeLoginBox(true); });
     on("fame-login-submit", doLoginModal);
     on("fame-login-signup-submit", doSignupModal);
     on("fame-login-setpins-submit", doSetPinsModal);
     on("fame-login-later-btn", function () { showLoginView("menu"); });
-    on("fame-login-close-btn", function () { closeLoginBox(false); });
+    on("fame-login-close-btn", function () { closeLoginBox(true); });
     var backs = loginEls.dialog ? loginEls.dialog.querySelectorAll("[data-fame-login-back]") : [];
     for (var i = 0; i < backs.length; i++) {
       backs[i].addEventListener("click", function () { setLoginStatus(""); showLoginView("menu"); });
@@ -1300,8 +1321,8 @@
     if (pw) pw.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); doLoginModal(); } });
     var pwNew = document.getElementById("fame-login-password-new");
     if (pwNew) pwNew.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); doSignupModal(); } });
-    overlay.addEventListener("click", function (ev) { if (ev.target === overlay) closeLoginBox(false); });
-    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && loginOpen) closeLoginBox(false); });
+    overlay.addEventListener("click", function (ev) { if (ev.target === overlay) closeLoginBox(true); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && loginOpen) closeLoginBox(true); });
   }
 
   function openLoginBox() {
@@ -1321,6 +1342,7 @@
   function closeLoginBox(cancel) {
     if (!loginEls || !loginOpen) return;
     loginOpen = false;
+    if (cancel) setLoginSkipped();
     var pw = document.getElementById("fame-login-password");
     if (pw) pw.value = "";
     var pwNew = document.getElementById("fame-login-password-new");
@@ -1337,7 +1359,7 @@
     setTimeout(function () {
       if (loginAutoOpened) return;
       loginAutoOpened = true;
-      if (!isLoggedIn() && !waLoggedIn() && !modalOpen) openLoginBox();
+      if (!isLoggedIn() && !waLoggedIn() && !loginSkipped() && !modalOpen) openLoginBox();
     }, 900);
   }
 
