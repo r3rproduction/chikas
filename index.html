@@ -875,7 +875,7 @@ input,select,textarea{font-size:16px!important}
 <h2 class="sec" data-fr="Discographie — l'EP" data-en="Discography — the EP">Discographie — l'EP</h2>
 <div class="card">
 <p data-fr="La discographie de Chikas : un seul EP pour l'instant — FUSION PURE (5 titres, 4 déc. 2026). Clique sur la pochette pour ouvrir l'EP, puis sur un titre pour l'écouter dans le lecteur 45 tours." data-en="Chikas' discography: a single EP so far — FUSION PURE (5 tracks, Dec. 4, 2026). Click the cover to open the EP, then a track title to hear it in the 45 RPM player.">La discographie de Chikas : un seul EP pour l'instant — FUSION PURE (5 titres, 4 déc. 2026). Clique sur la pochette pour ouvrir l'EP, puis sur un titre pour l'écouter dans le lecteur 45 tours.</p>
-<p data-fr="Chaque chanson disponible en MP3 remasterisé a son bouton « Télécharger » sous son titre — 0,50 $ CA la chanson. Le paiement (PayPal) n’est pas encore branché : les boutons affichent « Paiement bientôt disponible » au clic, et aucun fichier n’est distribué gratuitement — sauf avec un code promo valide (téléchargements gratuits et illimités). Un seul lecteur joue à la fois : lancer un autre lecteur arrête celui en cours." data-en="Every song available as a remastered MP3 has its “Download” button under its title — $0.50 CAD per song. Payment (PayPal) is not connected yet: the buttons show “Payment coming soon” when clicked, and no file is given away for free — except with a valid promo code (free unlimited downloads). Only one player plays at a time: starting another player stops the one in progress.">Chaque chanson disponible en MP3 remasterisé a son bouton « Télécharger » sous son titre — 0,50 $ CA la chanson. Le paiement (PayPal) n’est pas encore branché : les boutons affichent « Paiement bientôt disponible » au clic, et aucun fichier n’est distribué gratuitement — sauf avec un code promo valide (téléchargements gratuits et illimités). Un seul lecteur joue à la fois : lancer un autre lecteur arrête celui en cours.</p>
+<p data-fr="Chaque chanson disponible en MP3 remasterisé a son bouton « Télécharger » sous son titre — 0,50 $ CA la chanson. Le paiement (PayPal) n’est pas encore branché : les boutons affichent « Paiement bientôt disponible » au clic, et aucun fichier n’est distribué gratuitement — sauf avec un code promo valide (téléchargements gratuits et illimités). Un seul lecteur joue à la fois : lancer un autre lecteur arrête celui en cours." data-en="Every song available as a remastered MP3 has its “Download” button under its title — $0.50 CAD per song. Payment (PayPal) is not connected yet: the buttons show “Payment coming soon” when clicked, and no file is given away for free — except with a valid promo code or the creator account (free for life) (free unlimited downloads). Only one player plays at a time: starting another player stops the one in progress.">Chaque chanson disponible en MP3 remasterisé a son bouton « Télécharger » sous son titre — 0,50 $ CA la chanson. Le paiement (PayPal) n’est pas encore branché : les boutons affichent « Paiement bientôt disponible » au clic, et aucun fichier n’est distribué gratuitement — sauf avec un code promo valide (téléchargements gratuits et illimités). Un seul lecteur joue à la fois : lancer un autre lecteur arrête celui en cours.</p>
 </div>
 <div class="album-grid">
 <article class="album-card">
@@ -905,7 +905,7 @@ input,select,textarea{font-size:16px!important}
 <li data-fr="Forfait 5 chansons : 1,79 $ CA" data-en="5-song bundle: CA$1.79">Forfait 5 chansons : 1,79 $ CA</li>
 <li data-fr="Forfait 25 chansons : 7,90 $ CA" data-en="25-song bundle: CA$7.90">Forfait 25 chansons : 7,90 $ CA</li>
 </ul>
-<p class="payment-note" data-fr="Paiement PayPal non branché — Paiement bientôt disponible. Aucun fichier distribué gratuitement sauf code promo valide." data-en="PayPal payment not connected yet — Payment coming soon. No file distributed for free except with a valid promo code.">Paiement PayPal non branché — Paiement bientôt disponible. Aucun fichier distribué gratuitement sauf code promo valide.</p>
+<p class="payment-note" data-fr="Paiement PayPal non branché — Paiement bientôt disponible. Aucun fichier distribué gratuitement sauf code promo valide ou compte créateur (gratuit à vie)." data-en="PayPal payment not connected yet — Payment coming soon. No file distributed for free except with a valid promo code.">Paiement PayPal non branché — Paiement bientôt disponible. Aucun fichier distribué gratuitement sauf code promo valide.</p>
 <div class="qq-controls">
 <input id="dl-search" type="search" placeholder="Rechercher un titre / Search a title" aria-label="Rechercher / Search">
 </div>
@@ -1191,12 +1191,43 @@ var PROMO_KEY='chikas_promo';
 var promoExpiresAt=null;
 var promoUnlocked=false;
 function promoFmtDate(iso){if(!iso)return '';try{var d=new Date(iso);if(isNaN(d.getTime()))return iso;return d.toLocaleDateString(LANG==='en'?'en-CA':'fr-CA',{year:'numeric',month:'long',day:'numeric'});}catch(e){return iso;}}
-function promoOkText(){var b=LANG==='en'?'Code accepted \u2014 free unlimited downloads':'Code accepté \u2014 téléchargements gratuits et illimités';var d=promoFmtDate(promoExpiresAt);return d?b+(LANG==='en'?' (valid until '+d+')':' (valide jusqu\'au '+d+')'):b;}
+function promoOkText(){if(window.__fameCreatorLifetime)return LANG==='en'?'Creator account \u2014 all downloads free for life':'Compte cr\u00e9ateur \u2014 tous les t\u00e9l\u00e9chargements gratuits \u00e0 vie';var b=LANG==='en'?'Code accepted \u2014 free unlimited downloads':'Code accepté \u2014 téléchargements gratuits et illimités';var d=promoFmtDate(promoExpiresAt);return d?b+(LANG==='en'?' (valid until '+d+')':' (valide jusqu\'au '+d+')'):b;}
 function promoExpiredText(exp){var d=promoFmtDate(exp||promoExpiresAt);return d?(LANG==='en'?('Code expired on '+d):('Code expiré le '+d)):(LANG==='en'?'Code expired':'Code expiré');}
 function promoNetText(){return LANG==='en'?'Could not verify \u2014 check your connection and try again.':'Vérification impossible \u2014 vérifiez la connexion puis réessayez.';}
 function promoReadStored(){try{var raw=localStorage.getItem(PROMO_KEY);if(!raw)return false;var d=JSON.parse(raw);if(!d||!d.expires_at)return false;var t=Date.parse(d.expires_at);if(isNaN(t)||t<=Date.now())return false;promoExpiresAt=d.expires_at;return true;}catch(e){return false;}}
 function promoClearStored(){try{localStorage.removeItem(PROMO_KEY);}catch(e){}promoExpiresAt=null;}
 promoUnlocked=promoReadStored();if(!promoUnlocked)promoClearStored();
+/* CREATOR-DOWNLOADS-FOREVER-2026-12-15: le compte createur verifie par le
+   serveur debloque tous les telechargements gratuitement a vie. Aucun code
+   promo requis pour Steve; les visiteurs gardent le parcours payant/promo. */
+(function(){
+  var CREATOR_KEY='chikas_promo';
+  var lastCreatorToken=null;
+  function creatorStored(){try{var d=JSON.parse(localStorage.getItem(CREATOR_KEY)||'null');return !!(d&&d.creator_lifetime);}catch(e){return false;}}
+  function creatorRefresh(){try{refreshDlLabels();}catch(e){}}
+  function creatorClear(){window.__fameCreatorLifetime=false;if(creatorStored()){try{localStorage.removeItem(CREATOR_KEY);}catch(e){}promoUnlocked=false;promoExpiresAt=null;creatorRefresh();}}
+  function checkCreatorDownloads(){
+    var token='';try{token=localStorage.getItem('fame-login-session')||'';}catch(e){}
+    if(token===lastCreatorToken)return;
+    lastCreatorToken=token;
+    if(!token){creatorClear();return;}
+    fetch('https://fame-server.thastevefame.workers.dev/api/creator/downloads/entitlement',{headers:{'x-login-session':token}})
+      .then(function(r){return r.json().then(function(d){return{status:r.status,data:d||{}};});})
+      .then(function(res){
+        var d=res.data||{};
+        if(res.status===200&&d.creator===true&&d.downloads&&d.downloads.free===true&&d.downloads.lifetime===true){
+          window.__fameCreatorLifetime=true;promoUnlocked=true;promoExpiresAt=null;
+          try{localStorage.setItem(CREATOR_KEY,JSON.stringify({expires_at:'2999-12-31T23:59:59.000Z',creator_lifetime:true,scope:'all-downloads'}));}catch(e){}
+          creatorRefresh();
+        }else{creatorClear();}
+      }).catch(function(){});
+  }
+  checkCreatorDownloads();
+  setInterval(checkCreatorDownloads,2000);
+  document.addEventListener('fame-creator-direct',checkCreatorDownloads);
+  window.addEventListener('storage',checkCreatorDownloads);
+})();
+
 function promoDlMany(urls){urls.forEach(function(u,i){setTimeout(function(){var a=document.createElement('a');a.href=u;var base=u.split('?')[0].split('/').pop();if(base)a.download=base;document.body.appendChild(a);a.click();a.remove();},400*i);});}
 function promoUrlsFor(btn){
   var u=btn.getAttribute('data-mp3');
