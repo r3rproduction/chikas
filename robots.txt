@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chikas.omegaai-fame.com/sitemap.xml
