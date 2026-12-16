@@ -384,3 +384,20 @@
   }
 
 })();
+
+/* ECOUTES-TOTAL-COMPILE-2026-12-15 : bloc En chiffres / total compile tous sites identique a Steve Fame.
+   Injecte seulement si le bloc statique de index.html est absent. */
+;(function(){
+  var HTML="<!-- ECOUTES-TOTAL-COMPILE-2026-12-15 START : meme bloc En chiffres / total compile tous sites que Steve Fame, chiffres propres a Chikas deja publies sur cette page -->\n<div id=\"ecoutes-total-compile\" style=\"text-align:center;border:1px solid #e33;border-radius:12px;padding:16px;margin:0 0 16px;background:rgba(230,0,0,.05)\">\n<p style=\"font-size:1.15rem;margin:0 0 .5rem\"><span data-fr=\"\u00c9coutes totales compil\u00e9es \u2014 tous sites : 8\" data-en=\"Total compiled plays \u2014 all sites: 8\">\u00c9coutes totales compil\u00e9es \u2014 tous sites : 8</span></p>\n<p style=\"text-align:center;margin:.25rem 0 1rem\"><span style=\"display:inline-block;background:#1e7d32;color:#fff;font-weight:bold;padding:.25rem .9rem;border-radius:999px;font-size:.95rem\" data-fr=\"\u2713 Total compil\u00e9 : 8 \u00e9coutes mesur\u00e9es \u2014 toutes plateformes (analyse OMEGA AI, minuit 8 d\u00e9c. 2026)\" data-en=\"\u2713 Compiled total: 8 measured plays \u2014 all platforms (OMEGA AI analysis, midnight Dec. 8, 2026)\">\u2713 Total compil\u00e9 : 8 \u00e9coutes mesur\u00e9es \u2014 toutes plateformes (analyse OMEGA AI, minuit 8 d\u00e9c. 2026)</span></p>\n<h3 style=\"text-align:center\" data-fr=\"\u00c9coutes en direct \u2014 compteur du portail\" data-en=\"Live plays \u2014 portal counter\">\u00c9coutes en direct \u2014 compteur du portail</h3>\n<p style=\"text-align:center;margin:.25rem 0\"><span data-total-compile-sync=\"#ecoutes-direct-total\" style=\"font-size:2.6rem;font-weight:bold\">8</span></p>\n<p style=\"text-align:center;font-size:.9rem;margin:.25rem 0\"><span data-fr=\"Grand total d\u2019\u00e9coutes compil\u00e9es, toutes plateformes \u2014 base mesur\u00e9e + lectures du portail en temps r\u00e9el\" data-en=\"Grand total of compiled plays, all platforms \u2014 measured base + live portal plays\">Grand total d\u2019\u00e9coutes compil\u00e9es, toutes plateformes \u2014 base mesur\u00e9e + lectures du portail en temps r\u00e9el</span></p>\n<p style=\"text-align:center;font-size:.9rem;margin:.5rem 0 0\"><span data-fr=\"Compilation tous sites : distributeur 8 \u00e9coutes (\u00ab Fusion Pure \u00bb, fen\u00eatre de 7 jours \u2014 pas un total de tous les temps) ; Spotify non mesur\u00e9 ; + lectures du portail en direct. Vues YouTube : 3, affich\u00e9es \u00e0 part, jamais additionn\u00e9es aux \u00e9coutes.\" data-en=\"All-sites compilation: distributor 8 plays (\u201cFusion Pure\u201d, 7-day window \u2014 not an all-time total); Spotify not measured; + live portal plays. YouTube views: 3, shown separately, never added to plays.\">Compilation tous sites : distributeur 8 \u00e9coutes (\u00ab Fusion Pure \u00bb, fen\u00eatre de 7 jours \u2014 pas un total de tous les temps) ; Spotify non mesur\u00e9 ; + lectures du portail en direct. Vues YouTube : 3, affich\u00e9es \u00e0 part, jamais additionn\u00e9es aux \u00e9coutes.</span></p>\n</div>\n<!-- ECOUTES-TOTAL-COMPILE-2026-12-15 END -->\n";
+  function sync(){var src=document.querySelector('[data-total-compile-sync]');if(!src)return;var t=document.querySelector(src.getAttribute('data-total-compile-sync'));if(t&&t.textContent.trim())src.textContent=t.textContent.trim();}
+  function inject(){
+    if(document.getElementById('ecoutes-total-compile')){sync();return;}
+    var box=document.querySelector('.omega-analyse-minuit');
+    if(!box)return;
+    box.insertAdjacentHTML('afterend',HTML);
+    if(window.FameEcoutesLocal&&window.FameEcoutesLocal.afficher){try{window.FameEcoutesLocal.afficher();}catch(e){}}
+    sync();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',inject);else inject();
+  setInterval(inject,3000);setInterval(sync,1000);
+})();
